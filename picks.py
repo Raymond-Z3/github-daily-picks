@@ -25,7 +25,7 @@ REPORTS_DIR = ROOT / "reports"
 
 TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
 # AI 使用 OpenAI 兼容接口，默认 DeepSeek；换其他厂商只需改这三个环境变量
-AI_KEY = os.environ.get("AI_API_KEY", "").strip()
+AI_KEY = re.sub(r"[^A-Za-z0-9_\-]", "", os.environ.get("AI_API_KEY", ""))  # 去掉粘贴带进来的空格/隐藏字符
 AI_ENDPOINT = os.environ.get("AI_BASE_URL", "").strip() or "https://api.deepseek.com/chat/completions"
 MODEL = os.environ.get("AI_MODEL", "").strip() or "deepseek-chat"
 MAX_NEW_PER_DAY = int(os.environ.get("MAX_NEW_PER_DAY", "40"))
@@ -377,7 +377,7 @@ def write_outputs(db, today_names):
 
 def main():
     db = json.loads(DATA_FILE.read_text("utf-8")) if DATA_FILE.exists() else {}
-    log(f"已有收录：{len(db)} 个；GitHub Token：{'有' if TOKEN else '无'}；AI：{MODEL if AI_KEY else '未配置'}")
+    log(f"已有收录：{len(db)} 个；GitHub Token：{'有' if TOKEN else '无'}；AI：{MODEL + f'（key 长度 {len(AI_KEY)}）' if AI_KEY else '未配置'}")
 
     cands = collect_candidates()
     for r in cands:
@@ -398,7 +398,8 @@ def main():
 
     DATA_FILE.parent.mkdir(exist_ok=True)
     DATA_FILE.write_text(json.dumps(db, ensure_ascii=False, indent=1), encoding="utf-8")
-    write_outputs(db, [r["full_name"] for r in new])
+    # 同一天跑多次时，日报包含当天所有新收录的
+    write_outputs(db, [n for n, r in db.items() if r.get("first_seen") == TODAY.isoformat()])
     log(f"✅ 完成。打开 {DOCS_DIR / 'index.html'} 查看")
 
 
