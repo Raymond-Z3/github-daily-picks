@@ -5,8 +5,8 @@
   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
   "language": "C++",
   "topics": [],
-  "stars": 56823,
-  "forks": 6587,
+  "stars": 56834,
+  "forks": 6588,
   "created_at": "2026-09-24",
   "pushed_at": "2026-12-08",
   "license": "MIT",
@@ -16,7 +16,15 @@
   "score": 6508.59,
   "first_seen": "2026-12-08",
   "category": "大模型与推理",
-  "icon": "🧠"
+  "icon": "🧠",
+  "summary": "一键在消费级硬件本地运行大模型的推理引擎",
+  "highlights": [
+   "支持 Intel/AMD/Nvidia/Apple 全硬件",
+   "Windows/Linux/Mac 一键安装",
+   "提供多档量化模型包适配显存"
+  ],
+  "audience": "本地部署大模型的开发者",
+  "ai": true
  },
  "lukasz-madon/awesome-remote-job": {
   "full_name": "lukasz-madon/awesome-remote-job",
@@ -28,7 +36,7 @@
    "awesome-list",
    "list"
   ],
-  "stars": 54723,
+  "stars": 54726,
   "forks": 5311,
   "created_at": "2015-01-02",
   "pushed_at": "2026-09-21",
@@ -39,7 +47,15 @@
   "score": 3619.32,
   "first_seen": "2026-12-08",
   "category": "学习资源",
-  "icon": "📚"
+  "icon": "🌍",
+  "summary": "远程工作资源与职位精选清单",
+  "highlights": [
+   "多语言 README 含简体中文",
+   "涵盖职位板、工具、社区",
+   "持续社区维护的 awesome 列表"
+  ],
+  "audience": "寻找远程工作的人",
+  "ai": true
  },
  "larpcity/larp": {
   "full_name": "larpcity/larp",
@@ -47,7 +63,7 @@
   "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
   "language": "HLSL",
   "topics": [],
-  "stars": 10009,
+  "stars": 10017,
   "forks": 1740,
   "created_at": "2026-12-05",
   "pushed_at": "2026-12-08",
@@ -58,7 +74,15 @@
   "score": 3340.96,
   "first_seen": "2026-12-08",
   "category": "游戏与 3D",
-  "icon": "🎮"
+  "icon": "🎮",
+  "summary": "Xbox Series 游戏在 Windows 上的 D3D12 兼容层",
+  "highlights": [
+   "基于 VIctory 修改的兼容层",
+   "不含任何游戏文件与资源",
+   "需用户自备游戏副本"
+  ],
+  "audience": "PC 游戏兼容层爱好者",
+  "ai": true
  },
  "RinDig/icm-architect": {
   "full_name": "RinDig/icm-architect",
@@ -66,8 +90,8 @@
   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
   "language": "Python",
   "topics": [],
-  "stars": 9303,
-  "forks": 877,
+  "stars": 9306,
+  "forks": 878,
   "created_at": "2026-07-18",
   "pushed_at": "2026-10-24",
   "license": "MIT",
@@ -77,7 +101,15 @@
   "score": 2670.03,
   "first_seen": "2026-12-08",
   "category": "AI 智能体",
-  "icon": "🤖"
+  "icon": "🗂️",
+  "summary": "用文件夹结构设计智能体工作区的技能",
+  "highlights": [
+   "遵循 Agent Skills 开放格式",
+   "支持构建与重构两种模式",
+   "以目录层级替代编排代码"
+  ],
+  "audience": "构建智能体架构的开发者",
+  "ai": true
  },
  "thesysdev/openui": {
   "full_name": "thesysdev/openui",
@@ -96,7 +128,7 @@
    "mastra",
    "react"
   ],
-  "stars": 20963,
+  "stars": 20970,
   "forks": 1645,
   "created_at": "2024-12-02",
   "pushed_at": "2026-12-08",
@@ -106,8 +138,16 @@
   "stars_gained": 1306,
   "score": 2669.39,
   "first_seen": "2026-12-08",
-  "category": "AI 智能体",
-  "icon": "🤖"
+  "category": "前端与 UI",
+  "icon": "🧩",
+  "summary": "生成式 UI 的开放标准与全栈框架",
+  "highlights": [
+   "流式优先的紧凑 UI 语言",
+   "支持 React/Vue/Svelte 等多运行时",
+   "可渲染到 Slack/Teams 等渠道"
+  ],
+  "audience": "做 AI 界面的前端工程师",
+  "ai": true
  },
  "wrong-nebula/sculta": {
   "full_name": "wrong-nebula/sculta",
@@ -124,7 +164,7 @@
    "rust",
    "step"
   ],
-  "stars": 13151,
+  "stars": 13155,
   "forks": 1067,
   "created_at": "2026-12-02",
   "pushed_at": "2026-12-08",
@@ -134,8 +174,16 @@
   "stars_gained": 0,
   "score": 2211.42,
   "first_seen": "2026-12-08",
-  "category": "AI 智能体",
-  "icon": "🤖"
+  "category": "游戏与 3D",
+  "icon": "🧊",
+  "summary": "纯 Rust 无头 3D 建模引擎，为 AI 智能体打造",
+  "highlights": [
+   "1.7MB 单二进制，比无头 Blender 小约 530 倍",
+   "冷启动加导出比 bpy 快约 77 倍",
+   "内置 MCP 服务器与声明式建模语言"
+  ],
+  "audience": "AI 智能体与 3D 开发者",
+  "ai": true
  },
  "magnitudedev/magnitude": {
   "full_name": "magnitudedev/magnitude",
@@ -143,7 +191,7 @@
   "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
   "language": "Rust",
   "topics": [],
-  "stars": 12169,
+  "stars": 12177,
   "forks": 1004,
   "created_at": "2026-06-12",
   "pushed_at": "2026-12-08",
@@ -154,7 +202,15 @@
   "score": 2141.83,
   "first_seen": "2026-12-08",
   "category": "大模型与推理",
-  "icon": "🧠"
+  "icon": "⚡",
+  "summary": "跨 GPU、内存与 SSD 分层的本地推理引擎",
+  "highlights": [
+   "模型分层到 GPU、RAM、SSD 运行",
+   "支持 Apple Silicon、NVIDIA、AMD、Intel 与纯 CPU",
+   "一键接入 Pi、Codex 等常用智能体"
+  ],
+  "audience": "本地跑大模型的开发者",
+  "ai": true
  },
  "tt-a1i/archify": {
   "full_name": "tt-a1i/archify",
@@ -183,7 +239,7 @@
    "system-design",
    "visualization"
   ],
-  "stars": 105845,
+  "stars": 105856,
   "forks": 7322,
   "created_at": "2026-04-15",
   "pushed_at": "2026-12-08",
@@ -194,7 +250,15 @@
   "score": 1935.56,
   "first_seen": "2026-12-08",
   "category": "AI 智能体",
-  "icon": "🤖"
+  "icon": "📊",
+  "summary": "把想法或代码库变成交互式图表的智能体技能",
+  "highlights": [
+   "10 种图表类型与一页式答案",
+   "支持架构诊断与 PR 讲解视频",
+   "适配 Claude Code、Codex、Cursor"
+  ],
+  "audience": "用 AI 编程的开发者",
+  "ai": true
  },
  "HKUDS/Game-Anything": {
   "full_name": "HKUDS/Game-Anything",
@@ -213,7 +277,7 @@
    "reinforcement-learning",
    "rl-environment"
   ],
-  "stars": 2910,
+  "stars": 2916,
   "forks": 294,
   "created_at": "2026-12-06",
   "pushed_at": "2026-12-07",
@@ -223,8 +287,16 @@
   "stars_gained": 0,
   "score": 1453.24,
   "first_seen": "2026-12-08",
-  "category": "AI 智能体",
-  "icon": "🤖"
+  "category": "学习资源",
+  "icon": "🎮",
+  "summary": "把任意知识主题变成可交互游戏的 AI 平台",
+  "highlights": [
+   "寓教于乐，在决策中学习知识",
+   "覆盖算法、乐理、法律等多领域",
+   "支持自建游戏并提交到 GameHub"
+  ],
+  "audience": "教育者与游戏化学习者",
+  "ai": true
  },
  "BitterSecurity/Decepticon": {
   "full_name": "BitterSecurity/Decepticon",
@@ -245,7 +317,7 @@
    "pentest",
    "pentesting"
   ],
-  "stars": 8751,
+  "stars": 8754,
   "forks": 1765,
   "created_at": "2025-06-06",
   "pushed_at": "2026-12-07",
@@ -255,8 +327,16 @@
   "stars_gained": 684,
   "score": 1402.57,
   "first_seen": "2026-12-08",
-  "category": "漏洞与 PoC",
-  "icon": "🐞"
+  "category": "渗透测试",
+  "icon": "🛡️",
+  "summary": "面向红队的自主 AI 黑客智能体",
+  "highlights": [
+   "Docker Compose 一键部署本地栈",
+   "集成 BloodHound、Sliver、Ghidra 等工具",
+   "交互式终端 CLI 与引导式配置"
+  ],
+  "audience": "红队与安全研究人员",
+  "ai": true
  },
  "bitcoin/bitcoin": {
   "full_name": "bitcoin/bitcoin",
@@ -270,7 +350,7 @@
    "cryptography",
    "p2p"
   ],
-  "stars": 92141,
+  "stars": 92144,
   "forks": 39887,
   "created_at": "2010-12-19",
   "pushed_at": "2026-12-07",
@@ -280,8 +360,16 @@
   "stars_gained": 573,
   "score": 1222.5,
   "first_seen": "2026-12-08",
-  "category": "量化与股票",
-  "icon": "📈"
+  "category": "其他精选",
+  "icon": "₿",
+  "summary": "比特币核心客户端，负责 P2P 网络与区块验证",
+  "highlights": [
+   "完整验证区块与交易",
+   "内置钱包与图形界面",
+   "MIT 开源，官方发布分支"
+  ],
+  "audience": "区块链开发者与研究者",
+  "ai": true
  },
  "Infisical/infisical": {
   "full_name": "Infisical/infisical",
@@ -310,7 +398,7 @@
    "security-tools",
    "vault"
   ],
-  "stars": 33208,
+  "stars": 33211,
   "forks": 2946,
   "created_at": "2022-08-05",
   "pushed_at": "2026-12-08",
@@ -320,8 +408,16 @@
   "stars_gained": 582,
   "score": 1221.38,
   "first_seen": "2026-12-08",
-  "category": "渗透测试",
-  "icon": "🛡️"
+  "category": "运维与云原生",
+  "icon": "🔐",
+  "summary": "开源密钥、证书与特权访问安全管理平台",
+  "highlights": [
+   "集中管理密钥与环境配置",
+   "支持同步到 GitHub、Vercel、AWS",
+   "覆盖 AI 智能体访问控制"
+  ],
+  "audience": "DevSecOps 与安全团队",
+  "ai": true
  },
  "jesdga95/basalt": {
   "full_name": "jesdga95/basalt",
@@ -329,7 +425,7 @@
   "description": "Local inference engine optimized for NVIDIA Blackwell",
   "language": "C++",
   "topics": [],
-  "stars": 4240,
+  "stars": 4243,
   "forks": 822,
   "created_at": "2026-10-06",
   "pushed_at": "2026-12-08",
@@ -340,7 +436,15 @@
   "score": 1126.01,
   "first_seen": "2026-12-08",
   "category": "大模型与推理",
-  "icon": "🧠"
+  "icon": "🪨",
+  "summary": "面向 NVIDIA Blackwell 优化的本地大模型推理引擎",
+  "highlights": [
+   "MoE 专家卸载到系统内存",
+   "兼容 OpenAI 与 Anthropic API",
+   "支持 DGX Spark 与多 GPU"
+  ],
+  "audience": "本地部署大模型的开发者",
+  "ai": true
  },
  "unslothai/unsloth": {
   "full_name": "unslothai/unsloth",
@@ -369,7 +473,7 @@
    "ui",
    "unsloth"
   ],
-  "stars": 82252,
+  "stars": 82254,
   "forks": 7903,
   "created_at": "2023-11-29",
   "pushed_at": "2026-12-08",
@@ -379,8 +483,16 @@
   "stars_gained": 483,
   "score": 1097.78,
   "first_seen": "2026-12-08",
-  "category": "AI 智能体",
-  "icon": "🤖"
+  "category": "大模型与推理",
+  "icon": "⚡",
+  "summary": "本地运行与训练大模型及扩散模型的桌面应用",
+  "highlights": [
+   "支持 GGUF、MLX、FP8 等格式",
+   "跨 Windows、Linux、macOS",
+   "多 GPU 与 Vulkan 后端"
+  ],
+  "audience": "想本地微调模型的用户",
+  "ai": true
  },
  "ChromeDevTools/chrome-devtools-mcp": {
   "full_name": "ChromeDevTools/chrome-devtools-mcp",
@@ -397,7 +509,7 @@
    "mcp-server",
    "puppeteer"
   ],
-  "stars": 61898,
+  "stars": 61901,
   "forks": 5231,
   "created_at": "2025-09-11",
   "pushed_at": "2026-12-07",
@@ -408,7 +520,15 @@
   "score": 1050.37,
   "first_seen": "2026-12-08",
   "category": "AI 智能体",
-  "icon": "🤖"
+  "icon": "🌐",
+  "summary": "让编码智能体控制并调试 Chrome 的 MCP 服务",
+  "highlights": [
+   "录制性能追踪并给出洞察",
+   "分析网络请求与控制台日志",
+   "基于 Puppeteer 的可靠自动化"
+  ],
+  "audience": "使用 AI 编码助手的开发者",
+  "ai": true
  },
  "mxhm11cr/WSM": {
   "full_name": "mxhm11cr/WSM",
@@ -416,7 +536,7 @@
   "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
   "language": "C++",
   "topics": [],
-  "stars": 5256,
+  "stars": 5258,
   "forks": 337,
   "created_at": "2026-12-02",
   "pushed_at": "2026-12-06",
@@ -426,8 +546,16 @@
   "stars_gained": 0,
   "score": 889.16,
   "first_seen": "2026-12-08",
-  "category": "iOS 与苹果",
-  "icon": "🍎"
+  "category": "其他精选",
+  "icon": "🖥️",
+  "summary": "在 Windows 上运行 macOS 应用的子系统",
+  "highlights": [
+   "后台虚拟化 macOS 运行时",
+   "应用窗口集成任务栏与剪贴板",
+   "支持 AMD 与 ARM64 路径"
+  ],
+  "audience": "Windows 跨平台用户",
+  "ai": true
  },
  "jundot/omlx": {
   "full_name": "jundot/omlx",
@@ -442,7 +570,7 @@
    "mlx",
    "openai-api"
   ],
-  "stars": 25070,
+  "stars": 25071,
   "forks": 2579,
   "created_at": "2026-02-13",
   "pushed_at": "2026-12-08",
@@ -453,7 +581,15 @@
   "score": 725.78,
   "first_seen": "2026-12-08",
   "category": "大模型与推理",
-  "icon": "🧠"
+  "icon": "🍎",
+  "summary": "面向 Apple Silicon 的 LLM 推理服务器",
+  "highlights": [
+   "连续批处理与 SSD 分层 KV 缓存",
+   "菜单栏管理模型与上下文",
+   "兼容 OpenAI API"
+  ],
+  "audience": "Mac 本地大模型用户",
+  "ai": true
  },
  "nvdriver/nvdriver": {
   "full_name": "nvdriver/nvdriver",
@@ -461,7 +597,7 @@
   "description": "",
   "language": "Rust",
   "topics": [],
-  "stars": 7632,
+  "stars": 7633,
   "forks": 972,
   "created_at": "2026-11-27",
   "pushed_at": "2026-12-08",
@@ -471,8 +607,16 @@
   "stars_gained": 0,
   "score": 710.92,
   "first_seen": "2026-12-08",
-  "category": "其他精选",
-  "icon": "✨"
+  "category": "运维与云原生",
+  "icon": "🎮",
+  "summary": "用 Rust 编写的开源 NVIDIA Linux 内核驱动",
+  "highlights": [
+   "no_std 干净室实现",
+   "兼容 CUDA 与图形栈",
+   "支持多代 GPU 架构"
+  ],
+  "audience": "Linux 内核与 GPU 开发者",
+  "ai": true
  },
  "erkamyaman/rust-anything": {
   "full_name": "erkamyaman/rust-anything",
@@ -501,7 +645,7 @@
    "rust",
    "typescript"
   ],
-  "stars": 15038,
+  "stars": 15040,
   "forks": 1277,
   "created_at": "2026-11-16",
   "pushed_at": "2026-12-07",
@@ -511,8 +655,16 @@
   "stars_gained": 0,
   "score": 707.84,
   "first_seen": "2026-12-08",
-  "category": "AI 智能体",
-  "icon": "🤖"
+  "category": "开发工具",
+  "icon": "🦀",
+  "summary": "借助编码智能体逐步将应用迁移到 Rust",
+  "highlights": [
+   "录制原行为并回放验证",
+   "逐函数迁移可随时回退",
+   "支持十余种源语言"
+  ],
+  "audience": "做代码迁移的开发者",
+  "ai": true
  },
  "MiniMax-AI/MFlashKV": {
   "full_name": "MiniMax-AI/MFlashKV",
@@ -520,7 +672,7 @@
   "description": "",
   "language": "C++",
   "topics": [],
-  "stars": 1951,
+  "stars": 1958,
   "forks": 158,
   "created_at": "2026-12-05",
   "pushed_at": "2026-12-06",
@@ -530,8 +682,16 @@
   "stars_gained": 0,
   "score": 654.13,
   "first_seen": "2026-12-08",
-  "category": "其他精选",
-  "icon": "✨"
+  "category": "数据库与存储",
+  "icon": "⚡",
+  "summary": "让加速器内核直接读写 NVMe SSD 的库",
+  "highlights": [
+   "4 KiB 块级 SSD 访问",
+   "CUDA 与昇腾双后端",
+   "原生流两阶段批处理"
+  ],
+  "audience": "高性能存储与 AI 系统工程师",
+  "ai": true
  },
  "sai2fast/zword": {
   "full_name": "sai2fast/zword",
@@ -539,7 +699,7 @@
   "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
   "language": "Rust",
   "topics": [],
-  "stars": 618,
+  "stars": 622,
   "forks": 68,
   "created_at": "2026-12-07",
   "pushed_at": "2026-12-07",
@@ -549,8 +709,16 @@
   "stars_gained": 0,
   "score": 608.92,
   "first_seen": "2026-12-08",
-  "category": "AI 智能体",
-  "icon": "🤖"
+  "category": "渗透测试",
+  "icon": "🔍",
+  "summary": "面向 AI 智能体的二进制逆向与反编译引擎",
+  "highlights": [
+   "整二进制秒级反编译，12000 函数 7 秒内完成",
+   "原生 MCP 服务，多智能体共享调用",
+   "每个结论标注直接读取或推断，可溯源"
+  ],
+  "audience": "逆向工程师与安全研究者",
+  "ai": true
  },
  "flectar/mail": {
   "full_name": "flectar/mail",
@@ -579,7 +747,7 @@
    "smtp",
    "windows"
   ],
-  "stars": 3292,
+  "stars": 3293,
   "forks": 297,
   "created_at": "2026-09-03",
   "pushed_at": "2026-12-08",
@@ -589,8 +757,16 @@
   "stars_gained": 270,
   "score": 585.55,
   "first_seen": "2026-12-08",
-  "category": "iOS 与苹果",
-  "icon": "🍎"
+  "category": "开发工具",
+  "icon": "📧",
+  "summary": "Rust 编写的极速原生邮件日历客户端",
+  "highlights": [
+   "空闲内存约 20MB，启动瞬时",
+   "邮件、日历、联系人一站式",
+   "本地优先，支持 IMAP/JMAP/CalDAV"
+  ],
+  "audience": "追求轻快的桌面邮件用户",
+  "ai": true
  },
  "liebridunin1973/meshmuse": {
   "full_name": "liebridunin1973/meshmuse",
@@ -618,7 +794,7 @@
    "text-to-3d",
    "windows"
   ],
-  "stars": 581,
+  "stars": 582,
   "forks": 8,
   "created_at": "2026-12-07",
   "pushed_at": "2026-12-07",
@@ -628,8 +804,16 @@
   "stars_gained": 0,
   "score": 574.77,
   "first_seen": "2026-12-08",
-  "category": "AI 智能体",
-  "icon": "🤖"
+  "category": "游戏与 3D",
+  "icon": "🎨",
+  "summary": "Blender 内的 AI 助手与 MCP 桥接插件",
+  "highlights": [
+   "自然语言生成物体、材质与灯光",
+   "每次改动前自动设检查点",
+   "支持本地或云端模型及外部 AI 客户端"
+  ],
+  "audience": "Blender 创作者与 3D 爱好者",
+  "ai": true
  },
  "avelino/awesome-go": {
   "full_name": "avelino/awesome-go",
@@ -644,7 +828,7 @@
    "golang-library",
    "hacktoberfest"
   ],
-  "stars": 198325,
+  "stars": 198327,
   "forks": 13903,
   "created_at": "2014-07-06",
   "pushed_at": "2026-12-06",
@@ -654,8 +838,16 @@
   "stars_gained": 219,
   "score": 570.77,
   "first_seen": "2026-12-08",
-  "category": "开发工具",
-  "icon": "🛠️"
+  "category": "学习资源",
+  "icon": "🐹",
+  "summary": "精选 Go 框架、库与软件资源大全",
+  "highlights": [
+   "社区长期维护的权威清单",
+   "覆盖框架、库、工具全领域",
+   "开放贡献，持续更新"
+  ],
+  "audience": "Go 开发者与学习者",
+  "ai": true
  },
  "atomsprout/vphone-windows": {
   "full_name": "atomsprout/vphone-windows",
@@ -687,7 +879,15 @@
   "score": 553.62,
   "first_seen": "2026-12-08",
   "category": "iOS 与苹果",
-  "icon": "🍎"
+  "icon": "📱",
+  "summary": "在 Windows 上以窗口运行完整 iOS 虚拟机",
+  "highlights": [
+   "QEMU 模拟 arm64，Vulkan 渲染画面",
+   "原生 Windows 运行，无需 WSL",
+   "早期可行性验证，可启动使用"
+  ],
+  "audience": "iOS 逆向与模拟器研究者",
+  "ai": true
  },
  "4lwayz/portwatch-vi": {
   "full_name": "4lwayz/portwatch-vi",
@@ -705,8 +905,16 @@
   "stars_gained": 0,
   "score": 540.06,
   "first_seen": "2026-12-08",
-  "category": "其他精选",
-  "icon": "✨"
+  "category": "游戏与 3D",
+  "icon": "🎮",
+  "summary": "追踪 GTA VI 社区移植与模拟进度的实时看板",
+  "highlights": [
+   "统一进度条展示最接近的移植项目",
+   "每 3 小时自动刷新数据",
+   "提供项目排行榜与假下载警告"
+  ],
+  "audience": "GTA 玩家与移植关注者",
+  "ai": true
  },
  "alesha-pro/llm.asm": {
   "full_name": "alesha-pro/llm.asm",
@@ -740,7 +948,15 @@
   "score": 525.03,
   "first_seen": "2026-12-08",
   "category": "大模型与推理",
-  "icon": "🧠"
+  "icon": "⚙️",
+  "summary": "纯汇编实现的裸机 UEFI AI 操作系统与 GPU 推理引擎",
+  "highlights": [
+   "零 Linux/CUDA/驱动依赖直接启动",
+   "单卡 RTX 3090 跑 Qwen4-35B-A3B",
+   "支持 Ring-0 热重载 C 应用"
+  ],
+  "audience": "底层与推理极客",
+  "ai": true
  },
  "nexu-io/opengame": {
   "full_name": "nexu-io/opengame",
@@ -769,7 +985,7 @@
    "vibe-coding",
    "wechat-minigame"
   ],
-  "stars": 6124,
+  "stars": 6125,
   "forks": 935,
   "created_at": "2026-11-25",
   "pushed_at": "2026-12-08",
@@ -780,7 +996,15 @@
   "score": 486.18,
   "first_seen": "2026-12-08",
   "category": "AI 智能体",
-  "icon": "🤖"
+  "icon": "🕹️",
+  "summary": "把编码智能体变成游戏工作室的超级游戏智能体",
+  "highlights": [
+   "支持 Claude Code、Codex、DeepSeek 等",
+   "25 个可一键改款的可玩模板",
+   "一键发布到多平台与广告网络"
+  ],
+  "audience": "AI 游戏开发者",
+  "ai": true
  },
  "shengshu-ai/Vidu-S3": {
   "full_name": "shengshu-ai/Vidu-S3",
@@ -798,8 +1022,16 @@
   "stars_gained": 0,
   "score": 444.2,
   "first_seen": "2026-12-08",
-  "category": "其他精选",
-  "icon": "✨"
+  "category": "AI 图像与视频",
+  "icon": "🎬",
+  "summary": "Vidu S3 实时数字人、视频编辑与代码驱动游戏开源实现",
+  "highlights": [
+   "数字人支持唇形同步与肢体动作",
+   "实时 1080p 视频流式生成",
+   "含推理代码、浏览器客户端与示例"
+  ],
+  "audience": "视频生成研究者",
+  "ai": true
  },
  "peroroti1973/biomewright": {
   "full_name": "peroroti1973/biomewright",
@@ -812,7 +1044,7 @@
    "games",
    "network"
   ],
-  "stars": 435,
+  "stars": 437,
   "forks": 4,
   "created_at": "2026-12-07",
   "pushed_at": "2026-12-07",
@@ -823,7 +1055,15 @@
   "score": 430.13,
   "first_seen": "2026-12-08",
   "category": "游戏与 3D",
-  "icon": "🎮"
+  "icon": "🌲",
+  "summary": "Blender 一站式程序化自然场景生成插件",
+  "highlights": [
+   "一键散布森林草地与岩石",
+   "沿曲线生成石墙与栅栏",
+   "基于几何节点全程可编辑"
+  ],
+  "audience": "Blender 场景美术",
+  "ai": true
  },
  "gary23w/f-ck_data_brokers": {
   "full_name": "gary23w/f-ck_data_brokers",
@@ -846,7 +1086,7 @@
    "privacy-tools",
    "python"
   ],
-  "stars": 4974,
+  "stars": 4975,
   "forks": 456,
   "created_at": "2026-11-26",
   "pushed_at": "2026-12-07",
@@ -856,8 +1096,16 @@
   "stars_gained": 0,
   "score": 428.52,
   "first_seen": "2026-12-08",
-  "category": "AI 智能体",
-  "icon": "🤖"
+  "category": "爬虫与自动化",
+  "icon": "🕵️",
+  "summary": "自动向数据经纪商发送退出与删除请求的 Python 脚本",
+  "highlights": [
+   "单文件零依赖，本地运行保护隐私",
+   "支持 CCPA/GDPR/LGPD 等法规",
+   "提供 CLI 与 MCP 服务接口"
+  ],
+  "audience": "关注隐私的普通用户",
+  "ai": true
  },
  "EL4CTEO/fast-anything": {
   "full_name": "EL4CTEO/fast-anything",
@@ -886,7 +1134,7 @@
    "rust",
    "typescript"
   ],
-  "stars": 6985,
+  "stars": 6986,
   "forks": 554,
   "created_at": "2026-11-21",
   "pushed_at": "2026-12-07",
@@ -896,8 +1144,16 @@
   "stars_gained": 0,
   "score": 427.3,
   "first_seen": "2026-12-08",
-  "category": "AI 智能体",
-  "icon": "🤖"
+  "category": "开发工具",
+  "icon": "⚡",
+  "summary": "用 AI 智能体把应用中最慢的 5% 函数移植到 Rust",
+  "highlights": [
+   "自动剖析定位性能热点函数",
+   "录制真实调用验证移植等价性",
+   "支持 Python/JS/Go/Java 等多语言"
+  ],
+  "audience": "做性能优化的开发者",
+  "ai": true
  },
  "bigedpauprof1983/commonvault": {
   "full_name": "bigedpauprof1983/commonvault",
@@ -919,7 +1175,15 @@
   "score": 427.11,
   "first_seen": "2026-12-08",
   "category": "游戏与 3D",
-  "icon": "🎮"
+  "icon": "🧱",
+  "summary": "Blender 内置的大型开放 3D 模型与材质资产库插件",
+  "highlights": [
+   "数十万 CC0/CC-BY 免费资产",
+   "侧边栏搜索并拖拽入场景",
+   "本地索引，二次搜索秒开"
+  ],
+  "audience": "Blender 3D 创作者",
+  "ai": true
  },
  "xikhar/pixelcore": {
   "full_name": "xikhar/pixelcore",
@@ -927,8 +1191,8 @@
   "description": "An Agent Skill for making pixel art games and animations",
   "language": "JavaScript",
   "topics": [],
-  "stars": 1637,
-  "forks": 146,
+  "stars": 1638,
+  "forks": 147,
   "created_at": "2026-12-04",
   "pushed_at": "2026-12-05",
   "license": "MIT",
@@ -937,8 +1201,16 @@
   "stars_gained": 0,
   "score": 414.56,
   "first_seen": "2026-12-08",
-  "category": "AI 智能体",
-  "icon": "🤖"
+  "category": "AI 图像与视频",
+  "icon": "🎮",
+  "summary": "制作像素风游戏与动画的 AI 智能体技能包",
+  "highlights": [
+   "内置零依赖 WebGL2 光照引擎",
+   "分层光照与运动算子合成每帧",
+   "支持无缝循环动画与任意尺寸"
+  ],
+  "audience": "像素艺术与游戏创作者",
+  "ai": true
  },
  "Reukix/Reloc": {
   "full_name": "Reukix/Reloc",
@@ -946,8 +1218,8 @@
   "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
   "language": "Swift",
   "topics": [],
-  "stars": 5092,
-  "forks": 1497,
+  "stars": 5093,
+  "forks": 1498,
   "created_at": "2026-11-25",
   "pushed_at": "2026-11-30",
   "license": "AGPL-3.0",
@@ -957,7 +1229,15 @@
   "score": 405.49,
   "first_seen": "2026-12-08",
   "category": "iOS 与苹果",
-  "icon": "🍎"
+  "icon": "📍",
+  "summary": "iPhone/iPad 本机外设级虚拟定位模拟工具",
+  "highlights": [
+   "iAP2/MFi-v3 鉴权注入 NMEA 定位",
+   "支持轨迹模拟、GPX 导入与虚拟摇杆",
+   "无需电脑、配对文件或 VPN"
+  ],
+  "audience": "iOS 开发调试人员",
+  "ai": true
  },
  "jackwener/OpenCLI": {
   "full_name": "jackwener/OpenCLI",
@@ -982,7 +1262,7 @@
    "playwright",
    "web-automation"
   ],
-  "stars": 32420,
+  "stars": 32424,
   "forks": 3239,
   "created_at": "2026-03-14",
   "pushed_at": "2026-12-08",
@@ -992,8 +1272,16 @@
   "stars_gained": 124,
   "score": 404.47,
   "first_seen": "2026-12-08",
-  "category": "AI 智能体",
-  "icon": "🤖"
+  "category": "爬虫与自动化",
+  "icon": "🌐",
+  "summary": "把任意网站变成 CLI，并驱动已登录 Chrome 供 AI 智能体使用",
+  "highlights": [
+   "170+ 内置站点适配器",
+   "复用已登录 Chrome 会话，无需导出 Cookie",
+   "支持 Claude Code、Cursor、MCP 等智能体"
+  ],
+  "audience": "AI 智能体与自动化开发者",
+  "ai": true
  },
  "DeadInternetStudios/100x-engineer-skill": {
   "full_name": "DeadInternetStudios/100x-engineer-skill",
@@ -1008,7 +1296,7 @@
    "cursor",
    "formal-verification"
   ],
-  "stars": 5364,
+  "stars": 5365,
   "forks": 471,
   "created_at": "2026-11-23",
   "pushed_at": "2026-12-07",
@@ -1019,7 +1307,15 @@
   "score": 371.7,
   "first_seen": "2026-12-08",
   "category": "AI 智能体",
-  "icon": "🤖"
+  "icon": "🧩",
+  "summary": "让编码智能体产出经形式化验证、可直接上线的代码技能",
+  "highlights": [
+   "把任务拆成小块并逐块形式化验证",
+   "校验各模块之间的组合正确性",
+   "兼容 Claude Code、Cursor、Codex 等"
+  ],
+  "audience": "使用 AI 编码的工程师",
+  "ai": true
  },
  "Hut-hzf/ung220z-tool": {
   "full_name": "Hut-hzf/ung220z-tool",
@@ -1027,8 +1323,8 @@
   "description": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
   "language": "Python",
   "topics": [],
-  "stars": 7588,
-  "forks": 1626,
+  "stars": 7590,
+  "forks": 1627,
   "created_at": "2026-11-15",
   "pushed_at": "2026-11-29",
   "license": "MIT",
@@ -1037,8 +1333,16 @@
   "stars_gained": 0,
   "score": 347.11,
   "first_seen": "2026-12-08",
-  "category": "开发工具",
-  "icon": "🛠️"
+  "category": "渗透测试",
+  "icon": "🔐",
+  "summary": "光猫凭据自查工具，支持多厂商固件指纹识别",
+  "highlights": [
+   "UNG220Z 一键提取有效凭据",
+   "适配中兴、烽火、华为、九联",
+   "按固件家族给出排障建议"
+  ],
+  "audience": "自查自有光猫的用户",
+  "ai": true
  },
  "huami1314/GestaltX": {
   "full_name": "huami1314/GestaltX",
@@ -1057,7 +1361,15 @@
   "score": 344.63,
   "first_seen": "2026-12-08",
   "category": "iOS 与苹果",
-  "icon": "🍎"
+  "icon": "📱",
+  "summary": "面向 iPhone/iPad 的 MobileGestalt 编辑器",
+  "highlights": [
+   "区域码与设备预设一键调整",
+   "支持备份与字段级编辑",
+   "覆盖灵动岛、AOD、Apple 智能等开关"
+  ],
+  "audience": "iOS 越狱与玩机用户",
+  "ai": true
  },
  "AFK-surf/xnulinux": {
   "full_name": "AFK-surf/xnulinux",
@@ -1075,8 +1387,16 @@
   "stars_gained": 0,
   "score": 344.05,
   "first_seen": "2026-12-08",
-  "category": "iOS 与苹果",
-  "icon": "🍎"
+  "category": "其他精选",
+  "icon": "🍎",
+  "summary": "把 XNU 作为内核模块加载进 Linux，运行 macOS 用户态",
+  "highlights": [
+   "以 xnu.ko 形式在 arm64 Linux 内启动 XNU",
+   "macOS 与 Linux 进程同核原生共存",
+   "无需虚拟机管理程序即可跑起桌面"
+  ],
+  "audience": "内核与系统研究爱好者",
+  "ai": true
  },
  "google-deepmind/formal-papers": {
   "full_name": "google-deepmind/formal-papers",
@@ -1084,7 +1404,7 @@
   "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
   "language": "Lean",
   "topics": [],
-  "stars": 1326,
+  "stars": 1327,
   "forks": 156,
   "created_at": "2026-12-04",
   "pushed_at": "2026-12-08",
@@ -1094,8 +1414,16 @@
   "stars_gained": 0,
   "score": 337.01,
   "first_seen": "2026-12-08",
-  "category": "其他精选",
-  "icon": "✨"
+  "category": "学习资源",
+  "icon": "📐",
+  "summary": "Lean 4 机器验证的数学与计算机科学形式化论文合集",
+  "highlights": [
+   "基于 PaperLib 共享定理库",
+   "AI 生成形式化降低门槛",
+   "megatheorem 机制追踪依赖"
+  ],
+  "audience": "形式化验证研究者",
+  "ai": true
  },
  "microsoft/FreeHand": {
   "full_name": "microsoft/FreeHand",
@@ -1111,7 +1439,7 @@
    "llm-agents",
    "terminal-agent"
   ],
-  "stars": 6647,
+  "stars": 6658,
   "forks": 464,
   "created_at": "2026-11-17",
   "pushed_at": "2026-12-07",
@@ -1122,7 +1450,15 @@
   "score": 330.48,
   "first_seen": "2026-12-08",
   "category": "AI 智能体",
-  "icon": "🤖"
+  "icon": "🤖",
+  "summary": "极简 bash 工具智能体框架，把决策权交给模型",
+  "highlights": [
+   "仅一个 bash 工具与 200 词提示",
+   "模型自管上下文与成本计量",
+   "前沿模型下更快更省更准"
+  ],
+  "audience": "AI 智能体开发者",
+  "ai": true
  },
  "krisgfx9/Wireless-Device-Battery-Monitor": {
   "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
@@ -1140,8 +1476,16 @@
   "stars_gained": 0,
   "score": 317.98,
   "first_seen": "2026-12-08",
-  "category": "其他精选",
-  "icon": "✨"
+  "category": "开发工具",
+  "icon": "🔋",
+  "summary": "在 Windows 任务栏显示无线外设电量的托盘小工具",
+  "highlights": [
+   "支持罗技雷蛇等多品牌",
+   "无需厂商软件",
+   "轻量托盘应用"
+  ],
+  "audience": "Windows 外设用户",
+  "ai": true
  },
  "baidu/Unlimited-SVG": {
   "full_name": "baidu/Unlimited-SVG",
@@ -1159,8 +1503,16 @@
   "stars_gained": 0,
   "score": 317.59,
   "first_seen": "2026-12-08",
-  "category": "其他精选",
-  "icon": "✨"
+  "category": "AI 图像与视频",
+  "icon": "🖼️",
+  "summary": "将任意图像重绘为可编辑 SVG 的多模态模型",
+  "highlights": [
+   "仅 0.5B 激活参数",
+   "支持超万 token 长序列生成",
+   "保留细节与空间坐标"
+  ],
+  "audience": "矢量图与 AI 图像开发者",
+  "ai": true
  },
  "luka0x12/Lyra": {
   "full_name": "luka0x12/Lyra",
@@ -1168,7 +1520,7 @@
   "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
   "language": "Python",
   "topics": [],
-  "stars": 1838,
+  "stars": 1839,
   "forks": 216,
   "created_at": "2026-12-02",
   "pushed_at": "2026-12-03",
@@ -1179,7 +1531,15 @@
   "score": 314.57,
   "first_seen": "2026-12-08",
   "category": "大模型与推理",
-  "icon": "🧠"
+  "icon": "🧠",
+  "summary": "单张 RTX 3060 Ti 从零训练的 326M 参数小模型",
+  "highlights": [
+   "完整预训练与 SFT 流程",
+   "6.4B token 训练数据",
+   "含终端聊天界面"
+  ],
+  "audience": "小模型训练学习者",
+  "ai": true
  },
  "pithings/unkernel": {
   "full_name": "pithings/unkernel",
@@ -1187,7 +1547,7 @@
   "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
   "language": "TypeScript",
   "topics": [],
-  "stars": 6838,
+  "stars": 6840,
   "forks": 526,
   "created_at": "2026-11-12",
   "pushed_at": "2026-12-08",
@@ -1197,8 +1557,16 @@
   "stars_gained": 0,
   "score": 279.5,
   "first_seen": "2026-12-08",
-  "category": "其他精选",
-  "icon": "✨"
+  "category": "运维与云原生",
+  "icon": "🐧",
+  "summary": "编译为 WebAssembly 的真实 Linux 内核，秒开 shell",
+  "highlights": [
+   "真实内核非模拟，含 MMU 与 ext4",
+   "启动到 shell 不到一秒",
+   "纯浏览器运行，无需安装"
+  ],
+  "audience": "内核与 WebAssembly 爱好者",
+  "ai": true
  },
  "INK-Q/agy-fast": {
   "full_name": "INK-Q/agy-fast",
@@ -1227,7 +1595,7 @@
    "plugin",
    "token-optimization"
   ],
-  "stars": 4722,
+  "stars": 4724,
   "forks": 233,
   "created_at": "2026-11-19",
   "pushed_at": "2026-12-08",
@@ -1238,7 +1606,15 @@
   "score": 262.05,
   "first_seen": "2026-12-08",
   "category": "AI 智能体",
-  "icon": "🤖"
+  "icon": "⚡",
+  "summary": "Antigravity 的 MCP 加速插件，降低延迟与 token",
+  "highlights": [
+   "减少 34% LLM 轮次",
+   "节省 31% token 配额",
+   "零依赖本地 MCP 插件"
+  ],
+  "audience": "Antigravity 智能体用户",
+  "ai": true
  },
  "WhiteBr1ck/agy-powertools": {
   "full_name": "WhiteBr1ck/agy-powertools",
@@ -1252,7 +1628,7 @@
    "telemetry",
    "ui-enhancement"
   ],
-  "stars": 5320,
+  "stars": 5323,
   "forks": 277,
   "created_at": "2026-11-16",
   "pushed_at": "2026-12-07",
@@ -1262,8 +1638,16 @@
   "stars_gained": 0,
   "score": 256.22,
   "first_seen": "2026-12-08",
-  "category": "其他精选",
-  "icon": "✨"
+  "category": "AI 智能体",
+  "icon": "🛠️",
+  "summary": "Antigravity 2.0 界面增强插件，汉化与用量监控",
+  "highlights": [
+   "13 种界面语言汉化",
+   "上下文与额度实时监控",
+   "多账号切换与用量面板"
+  ],
+  "audience": "Antigravity 重度使用者",
+  "ai": true
  },
  "datawhalechina/how-agentic": {
   "full_name": "datawhalechina/how-agentic",
@@ -1271,7 +1655,7 @@
   "description": "📚 《从零开始设计智能体》",
   "language": "Python",
   "topics": [],
-  "stars": 1000,
+  "stars": 1001,
   "forks": 90,
   "created_at": "2026-12-04",
   "pushed_at": "2026-12-08",
@@ -1281,8 +1665,16 @@
   "stars_gained": 0,
   "score": 254.3,
   "first_seen": "2026-12-08",
-  "category": "AI 智能体",
-  "icon": "🤖"
+  "category": "学习资源",
+  "icon": "📚",
+  "summary": "《从零开始设计智能体》开源教程",
+  "highlights": [
+   "系统讲解智能体基础知识",
+   "配套可动手实验代码",
+   "覆盖记忆、多智能体等专题"
+  ],
+  "audience": "智能体学习者与开发者",
+  "ai": true
  },
  "RMvdesi/obsidian-prism": {
   "full_name": "RMvdesi/obsidian-prism",
@@ -1300,7 +1692,7 @@
    "ui-theme",
    "webgl2"
   ],
-  "stars": 4984,
+  "stars": 4986,
   "forks": 230,
   "created_at": "2026-11-17",
   "pushed_at": "2026-12-08",
@@ -1310,8 +1702,16 @@
   "stars_gained": 0,
   "score": 251.11,
   "first_seen": "2026-12-08",
-  "category": "游戏与 3D",
-  "icon": "🎮"
+  "category": "前端与 UI",
+  "icon": "🎨",
+  "summary": "Antigravity 原生光学 UI 主题套件",
+  "highlights": [
+   "四套明暗主题一键切换",
+   "弹簧动画与像素吉祥物",
+   "512K 上下文可视化"
+  ],
+  "audience": "Antigravity 界面定制爱好者",
+  "ai": true
  },
  "MiniMax-AI/MiniMax-M4": {
   "full_name": "MiniMax-AI/MiniMax-M4",
@@ -1319,7 +1719,7 @@
   "description": "",
   "language": "",
   "topics": [],
-  "stars": 1202,
+  "stars": 1203,
   "forks": 54,
   "created_at": "2026-12-03",
   "pushed_at": "2026-12-04",
@@ -1329,8 +1729,16 @@
   "stars_gained": 0,
   "score": 247.33,
   "first_seen": "2026-12-08",
-  "category": "其他精选",
-  "icon": "✨"
+  "category": "大模型与推理",
+  "icon": "🧠",
+  "summary": "MiniMax 开源多模态 MoE 大模型 M4",
+  "highlights": [
+   "2.74T 总参数、66B 激活参数",
+   "原生多模态与 1M token 上下文",
+   "MSA2 稀疏注意力与 SSD KV 卸载"
+  ],
+  "audience": "大模型研究与部署者",
+  "ai": true
  },
  "Eynnzerr/TelemetryCleaner": {
   "full_name": "Eynnzerr/TelemetryCleaner",
@@ -1349,7 +1757,15 @@
   "score": 246.34,
   "first_seen": "2026-12-08",
   "category": "移动开发",
-  "icon": "📱"
+  "icon": "🧹",
+  "summary": "免 Root 清理安卓预装遥测组件",
+  "highlights": [
+   "基于 Shizuku 免 Root 卸载",
+   "检测运营商隐私采集模块",
+   "支持卸载与恢复管理"
+  ],
+  "audience": "关注隐私的安卓用户",
+  "ai": true
  },
  "simplexai-labs/linger": {
   "full_name": "simplexai-labs/linger",
@@ -1383,7 +1799,15 @@
   "score": 243.94,
   "first_seen": "2026-12-08",
   "category": "AI 智能体",
-  "icon": "🤖"
+  "icon": "🤖",
+  "summary": "完全本地运行的个人 AI 智能体",
+  "highlights": [
+   "12GB 显卡跑 125B 级模型",
+   "本地推理零 token 费用",
+   "记忆与主动执行任务"
+  ],
+  "audience": "本地 AI 爱好者",
+  "ai": true
  },
  "xikhar/papercraft": {
   "full_name": "xikhar/papercraft",
@@ -1391,7 +1815,7 @@
   "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
   "language": "JavaScript",
   "topics": [],
-  "stars": 3792,
+  "stars": 3793,
   "forks": 360,
   "created_at": "2026-11-21",
   "pushed_at": "2026-11-28",
@@ -1401,8 +1825,16 @@
   "stars_gained": 0,
   "score": 235.19,
   "first_seen": "2026-12-08",
-  "category": "AI 智能体",
-  "icon": "🤖"
+  "category": "游戏与 3D",
+  "icon": "📄",
+  "summary": "纸艺立体风格的智能体技能",
+  "highlights": [
+   "three.js 纸模型视觉风格",
+   "可构建游戏与交互动画",
+   "含测量与评审迭代流程"
+  ],
+  "audience": "AI 生成 3D 场景开发者",
+  "ai": true
  },
  "deepseek-ai/chat-demo": {
   "full_name": "deepseek-ai/chat-demo",
@@ -1421,7 +1853,15 @@
   "score": 234.09,
   "first_seen": "2026-12-08",
   "category": "大模型与推理",
-  "icon": "🧠"
+  "icon": "💬",
+  "summary": "DeepSeek API 静态聊天演示",
+  "highlights": [
+   "纯前端直连 API 无需后端",
+   "支持深度思考与联网搜索",
+   "多会话分支与附件上传"
+  ],
+  "audience": "想快速体验 DeepSeek 者",
+  "ai": true
  },
  "BilibiliSponsorBlock/plugin": {
   "full_name": "BilibiliSponsorBlock/plugin",
@@ -1429,7 +1869,7 @@
   "description": "小电视空降助手（Re 复活版？）",
   "language": "TypeScript",
   "topics": [],
-  "stars": 683,
+  "stars": 684,
   "forks": 47,
   "created_at": "2026-12-05",
   "pushed_at": "2026-12-08",
@@ -1439,8 +1879,16 @@
   "stars_gained": 0,
   "score": 231.88,
   "first_seen": "2026-12-08",
-  "category": "其他精选",
-  "icon": "✨"
+  "category": "前端与 UI",
+  "icon": "📺",
+  "summary": "B站视频广告片段自动跳过浏览器插件",
+  "highlights": [
+   "自动跳过赞助与软广片段",
+   "支持跳过开场结尾与三连提示",
+   "网友众包标注片段"
+  ],
+  "audience": "B站重度用户",
+  "ai": true
  },
  "RX-003/g1-multiline-research": {
   "full_name": "RX-003/g1-multiline-research",
@@ -1459,7 +1907,15 @@
   "score": 231.51,
   "first_seen": "2026-12-08",
   "category": "其他精选",
-  "icon": "✨"
+  "icon": "🧪",
+  "summary": "Google One 多商品订阅链路复现研究笔记",
+  "highlights": [
+   "操作手册与踩坑清单",
+   "三阶段下单流程记录",
+   "附 Windows 控制台工具"
+  ],
+  "audience": "技术研究爱好者",
+  "ai": true
  },
  "DimitriFourny/vibeOS": {
   "full_name": "DimitriFourny/vibeOS",
@@ -1477,8 +1933,16 @@
   "stars_gained": 0,
   "score": 224.67,
   "first_seen": "2026-12-08",
-  "category": "大模型与推理",
-  "icon": "🧠"
+  "category": "其他精选",
+  "icon": "🖥️",
+  "summary": "LLM 全自动编写的 arm64 Rust 桌面操作系统",
+  "highlights": [
+   "零第三方依赖 739KiB 内核",
+   "10ms 出首帧桌面",
+   "空闲仅占 11MiB 内存"
+  ],
+  "audience": "OS 与 Rust 爱好者",
+  "ai": true
  },
  "vercel-labs/tui": {
   "full_name": "vercel-labs/tui",
@@ -1497,7 +1961,15 @@
   "score": 214.68,
   "first_seen": "2026-12-08",
   "category": "开发工具",
-  "icon": "🛠️"
+  "icon": "⌨️",
+  "summary": "TypeScript 编写、可编译为原生二进制的终端 UI 库",
+  "highlights": [
+   "声明式 view 全屏渲染",
+   "处理按键鼠标与 Unicode 宽度",
+   "同一文件可编译原生可执行"
+  ],
+  "audience": "终端应用开发者",
+  "ai": true
  },
  "ZiChuanLan/freebie-radar": {
   "full_name": "ZiChuanLan/freebie-radar",
@@ -1505,7 +1977,7 @@
   "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
   "language": "TypeScript",
   "topics": [],
-  "stars": 5132,
+  "stars": 5135,
   "forks": 644,
   "created_at": "2026-11-12",
   "pushed_at": "2026-12-08",
@@ -1515,8 +1987,16 @@
   "stars_gained": 0,
   "score": 211.59,
   "first_seen": "2026-12-08",
-  "category": "其他精选",
-  "icon": "✨"
+  "category": "爬虫与自动化",
+  "icon": "📡",
+  "summary": "多源福利资讯聚合与 AI 过滤推送雷达",
+  "highlights": [
+   "116 个内置采集源",
+   "AI 语义定级过滤假福利",
+   "多路由 Telegram 精准推送"
+  ],
+  "audience": "自托管信息聚合玩家",
+  "ai": true
  },
  "XinaTian/MROffice": {
   "full_name": "XinaTian/MROffice",
@@ -1556,7 +2036,15 @@
   "score": 196.54,
   "first_seen": "2026-12-08",
   "category": "AI 智能体",
-  "icon": "🤖"
+  "icon": "📄",
+  "summary": "开源 AI 办公套件，浏览器内编辑 Office 文档",
+  "highlights": [
+   "AI 直接编辑真实 Word/Excel/PPT 文件",
+   "支持文档、表格、演示、PDF 与代码编辑",
+   "提供 MCP 接入 Claude、ChatGPT 等"
+  ],
+  "audience": "办公自动化开发者",
+  "ai": true
  },
  "pierridotite/mobile-agent-testers": {
   "full_name": "pierridotite/mobile-agent-testers",
@@ -1585,7 +2073,7 @@
    "test-automation",
    "ui-testing"
   ],
-  "stars": 4019,
+  "stars": 4020,
   "forks": 467,
   "created_at": "2026-11-16",
   "pushed_at": "2026-12-07",
@@ -1596,7 +2084,15 @@
   "score": 195.31,
   "first_seen": "2026-12-08",
   "category": "AI 智能体",
-  "icon": "🤖"
+  "icon": "📱",
+  "summary": "20 个 AI 测试员并行在模拟器上测 App",
+  "highlights": [
+   "Claude Code 智能体自动操作模拟器",
+   "发现布局、翻译与无障碍缺陷",
+   "基于 GitHub Actions 免费运行"
+  ],
+  "audience": "移动端测试工程师",
+  "ai": true
  },
  "EL4CTEO/rust-blender-mcp": {
   "full_name": "EL4CTEO/rust-blender-mcp",
@@ -1620,8 +2116,8 @@
    "rendering",
    "rust"
   ],
-  "stars": 833,
-  "forks": 57,
+  "stars": 834,
+  "forks": 58,
   "created_at": "2026-12-03",
   "pushed_at": "2026-12-07",
   "license": "Apache-2.0",
@@ -1630,8 +2126,16 @@
   "stars_gained": 0,
   "score": 171.97,
   "first_seen": "2026-12-08",
-  "category": "AI 智能体",
-  "icon": "🤖"
+  "category": "游戏与 3D",
+  "icon": "🧊",
+  "summary": "Rust 实现的 Blender MCP，工具调用更快",
+  "highlights": [
+   "21 个类型化建模与渲染工具",
+   "批量调用与事务式撤销回滚",
+   "支持多角度截图与视觉诊断"
+  ],
+  "audience": "3D 建模与 AI 开发者",
+  "ai": true
  },
  "sarvarbekabdupattoyev/dictator-win": {
   "full_name": "sarvarbekabdupattoyev/dictator-win",
@@ -1664,7 +2168,15 @@
   "score": 169.52,
   "first_seen": "2026-12-08",
   "category": "AI 智能体",
-  "icon": "🤖"
+  "icon": "🤖",
+  "summary": "Windows 开源 AI 智能体，控制应用与文件",
+  "highlights": [
+   "控制 Windows 应用、Chrome 与文件",
+   "Docker 隔离运行，Telegram 下发任务",
+   "交互式图谱展示深度记忆"
+  ],
+  "audience": "桌面自动化爱好者",
+  "ai": true
  },
  "FrigadeHQ/yogurt": {
   "full_name": "FrigadeHQ/yogurt",
@@ -1703,8 +2215,16 @@
   "stars_gained": 0,
   "score": 168.85,
   "first_seen": "2026-12-08",
-  "category": "AI 智能体",
-  "icon": "🤖"
+  "category": "AI 语音",
+  "icon": "🎙️",
+  "summary": "本地私密 AI 会议记录，无需会议机器人",
+  "highlights": [
+   "本地转写与总结，数据不出本机",
+   "自动识别 Zoom/Teams 发言人",
+   "跨会议问答并附来源引用"
+  ],
+  "audience": "注重隐私的职场人",
+  "ai": true
  },
  "nvdriver/nvdriver-windows": {
   "full_name": "nvdriver/nvdriver-windows",
@@ -1721,7 +2241,7 @@
    "wddm",
    "windows"
   ],
-  "stars": 796,
+  "stars": 797,
   "forks": 43,
   "created_at": "2026-12-03",
   "pushed_at": "2026-12-08",
@@ -1731,8 +2251,16 @@
   "stars_gained": 0,
   "score": 164.03,
   "first_seen": "2026-12-08",
-  "category": "其他精选",
-  "icon": "✨"
+  "category": "开发工具",
+  "icon": "🖥️",
+  "summary": "纯 Rust 开源 NVIDIA Windows 显卡驱动项目",
+  "highlights": [
+   "100% Rust 净室实现",
+   "目标覆盖 CUDA、桌面与游戏",
+   "基于 Linux 版 nvdriver 架构"
+  ],
+  "audience": "驱动与系统底层开发者",
+  "ai": true
  },
  "PIE-xu/WCDuoGlass": {
   "full_name": "PIE-xu/WCDuoGlass",
@@ -1750,8 +2278,16 @@
   "stars_gained": 0,
   "score": 157.96,
   "first_seen": "2026-12-08",
-  "category": "其他精选",
-  "icon": "✨"
+  "category": "iOS 与苹果",
+  "icon": "🧊",
+  "summary": "非 Duo 直板机开启微信液态玻璃界面",
+  "highlights": [
+   "不越狱不注入 dylib",
+   "改写微信实验缓存文件",
+   "逆向 PBCoder 序列化格式"
+  ],
+  "audience": "iOS 逆向与折腾玩家",
+  "ai": true
  },
  "d3xvn/pawn": {
   "full_name": "d3xvn/pawn",
@@ -1776,7 +2312,15 @@
   "score": 155.99,
   "first_seen": "2026-12-08",
   "category": "大模型与推理",
-  "icon": "🧠"
+  "icon": "♟️",
+  "summary": "0.94M 参数无搜索国际象棋 Transformer",
+  "highlights": [
+   "单次前向推理无需树搜索",
+   "DeepMind 谜题集 74.6% 准确率",
+   "单台 MacBook 十小时训练完成"
+  ],
+  "audience": "AI 棋类与小型模型研究者",
+  "ai": true
  },
  "aporiafox/AI-Xue": {
   "full_name": "aporiafox/AI-Xue",
@@ -1792,7 +2336,7 @@
    "textbook",
    "typst"
   ],
-  "stars": 549,
+  "stars": 550,
   "forks": 58,
   "created_at": "2026-12-04",
   "pushed_at": "2026-12-08",
@@ -1802,8 +2346,16 @@
   "stars_gained": 0,
   "score": 140.66,
   "first_seen": "2026-12-08",
-  "category": "大模型与推理",
-  "icon": "🧠"
+  "category": "学习资源",
+  "icon": "📘",
+  "summary": "高中人工智能通识实验教科书上下两册",
+  "highlights": [
+   "Typst 源码与高清 PDF 开源",
+   "用高中数学生动讲透 AI 原理",
+   "89 幅原创图表与漫画"
+  ],
+  "audience": "高中生与 AI 零基础读者",
+  "ai": true
  },
  "VRonGitHub/RustCord": {
   "full_name": "VRonGitHub/RustCord",
@@ -1833,8 +2385,16 @@
   "stars_gained": 0,
   "score": 121.45,
   "first_seen": "2026-12-08",
-  "category": "iOS 与苹果",
-  "icon": "🍎"
+  "category": "开发工具",
+  "icon": "💬",
+  "summary": "Rust 编写的轻量原生 Discord 客户端",
+  "highlights": [
+   "无 Electron 与浏览器内核",
+   "跨 Windows、Linux、macOS",
+   "体积小、启动快"
+  ],
+  "audience": "追求轻量的 Discord 用户",
+  "ai": true
  },
  "huladabang/luci-theme-maofan": {
   "full_name": "huladabang/luci-theme-maofan",
@@ -1842,7 +2402,7 @@
   "description": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
   "language": "JavaScript",
   "topics": [],
-  "stars": 683,
+  "stars": 684,
   "forks": 66,
   "created_at": "2026-12-02",
   "pushed_at": "2026-12-06",
@@ -1852,8 +2412,16 @@
   "stars_gained": 0,
   "score": 118.72,
   "first_seen": "2026-12-08",
-  "category": "其他精选",
-  "icon": "✨"
+  "category": "运维与云原生",
+  "icon": "🐱",
+  "summary": "OpenWrt 现代极简主题与家庭网络仪表盘",
+  "highlights": [
+   "一键脚本安装升级并校验 SHA256",
+   "实时连接明细与终端静态 IP 分配",
+   "浅色深色双模式全端自适应"
+  ],
+  "audience": "软路由与 OpenWrt 用户",
+  "ai": true
  },
  "viante-ai/free-face-recognition": {
   "full_name": "viante-ai/free-face-recognition",
@@ -1871,8 +2439,16 @@
   "stars_gained": 0,
   "score": 118.02,
   "first_seen": "2026-12-08",
-  "category": "开发工具",
-  "icon": "🛠️"
+  "category": "AI 图像与视频",
+  "icon": "🙂",
+  "summary": "本地部署的人脸检测、属性分析与 1:1 比对 SDK",
+  "highlights": [
+   "HTTP API 支持文件与 Base64 输入",
+   "输出年龄性别情绪等面部属性",
+   "附带 Gradio 演示便于集成"
+  ],
+  "audience": "人脸识别应用开发者",
+  "ai": true
  },
  "Kenzamn/lily": {
   "full_name": "Kenzamn/lily",
@@ -1891,7 +2467,15 @@
   "score": 91.4,
   "first_seen": "2026-12-08",
   "category": "其他精选",
-  "icon": "✨"
+  "icon": "📄",
+  "summary": "一个以 HTML 为主的仓库，暂无说明文档",
+  "highlights": [
+   "仓库信息极少",
+   "以 HTML 页面为主",
+   "需自行查看源码了解用途"
+  ],
+  "audience": "好奇的浏览者",
+  "ai": true
  },
  "DrCintas/quantum-safe": {
   "full_name": "DrCintas/quantum-safe",
@@ -1920,8 +2504,16 @@
   "stars_gained": 0,
   "score": 86.16,
   "first_seen": "2026-12-08",
-  "category": "渗透测试",
-  "icon": "🛡️"
+  "category": "AI 智能体",
+  "icon": "🔐",
+  "summary": "把代码库迁移到抗量子密码的智能体技能",
+  "highlights": [
+   "扫描 RSA/ECC 等弱加密并排序",
+   "迁移到混合 ML-KEM 与 ML-DSA",
+   "自动测试验证并生成迁移报告"
+  ],
+  "audience": "关注后量子安全的工程师",
+  "ai": true
  },
  "matheusmongarde/zapflow": {
   "full_name": "matheusmongarde/zapflow",
@@ -1961,7 +2553,15 @@
   "score": 77.36,
   "first_seen": "2026-12-08",
   "category": "AI 智能体",
-  "icon": "🤖"
+  "icon": "💬",
+  "summary": "把 WhatsApp 变成自带 AI 客服的免费 CRM",
+  "highlights": [
+   "看板漏斗、Pix 与日程一体化",
+   "接入 Claude、GPT、Gemini 智能体",
+   "可自托管在个人电脑或 VPS"
+  ],
+  "audience": "小微商家与销售团队",
+  "ai": true
  },
  "Eas00000n/persona-loop": {
   "full_name": "Eas00000n/persona-loop",
@@ -1981,7 +2581,7 @@
    "prompt-engineering",
    "roleplay"
   ],
-  "stars": 144,
+  "stars": 145,
   "forks": 14,
   "created_at": "2026-12-06",
   "pushed_at": "2026-12-07",
@@ -1992,7 +2592,15 @@
   "score": 74.4,
   "first_seen": "2026-12-08",
   "category": "AI 智能体",
-  "icon": "🤖"
+  "icon": "🎭",
+  "summary": "循环调优 AI 角色人设，让回复更像真人说话",
+  "highlights": [
+   "用真实模型跑数百条回复盲审",
+   "定位人设中导致出戏的具体句子",
+   "多轮迭代并含真人盲测验收"
+  ],
+  "audience": "AI 角色与聊天机器人开发者",
+  "ai": true
  },
  "mogons/post-quantum-cryptography-rs": {
   "full_name": "mogons/post-quantum-cryptography-rs",
@@ -2019,8 +2627,16 @@
   "stars_gained": 0,
   "score": 71.54,
   "first_seen": "2026-12-08",
-  "category": "渗透测试",
-  "icon": "🛡️"
+  "category": "开发工具",
+  "icon": "🔐",
+  "summary": "Rust 抗量子密码学统一封装库，安全且难误用",
+  "highlights": [
+   "统一 MLDSA、EdDSA、X-WING 等 API",
+   "参数按抗量子安全等级选取",
+   "封装经审计的密码学库"
+  ],
+  "audience": "Rust 安全与密码学开发者",
+  "ai": true
  },
  "NVlabs/nanolize": {
   "full_name": "NVlabs/nanolize",
@@ -2036,7 +2652,7 @@
    "mcp",
    "token-efficiency"
   ],
-  "stars": 274,
+  "stars": 275,
   "forks": 16,
   "created_at": "2026-12-04",
   "pushed_at": "2026-12-08",
@@ -2047,7 +2663,15 @@
   "score": 71.04,
   "first_seen": "2026-12-08",
   "category": "AI 智能体",
-  "icon": "🤖"
+  "icon": "🧬",
+  "summary": "用编码智能体把仓库重写为更精简的 nano 版本",
+  "highlights": [
+   "代码量减半并保留选定行为",
+   "接入 Claude Code、Codex 等智能体",
+   "降低 token 消耗与认知负担"
+  ],
+  "audience": "维护大型代码库的开发者",
+  "ai": true
  },
  "felipebossolani/roadmap-engenharia-ia": {
   "full_name": "felipebossolani/roadmap-engenharia-ia",
@@ -2072,8 +2696,16 @@
   "stars_gained": 0,
   "score": 66.61,
   "first_seen": "2026-12-08",
-  "category": "AI 智能体",
-  "icon": "🤖"
+  "category": "学习资源",
+  "icon": "🗺️",
+  "summary": "葡萄牙语 AI 工程学习路线图，从后端到生产",
+  "highlights": [
+   "11 个阶段覆盖 LLM、RAG、智能体",
+   "每阶段附至少三个学习来源",
+   "标注葡语可用资源"
+  ],
+  "audience": "葡语 AI 工程学习者",
+  "ai": true
  },
  "ForceCarpenterHearth/freellmapi-hub": {
   "full_name": "ForceCarpenterHearth/freellmapi-hub",
@@ -2104,7 +2736,15 @@
   "score": 55.91,
   "first_seen": "2026-12-08",
   "category": "大模型与推理",
-  "icon": "🧠"
+  "icon": "🔌",
+  "summary": "聚合 87 家免费 LLM 的 OpenAI 兼容网关",
+  "highlights": [
+   "单一 /v1 端点接入海量免费模型",
+   "Windows 桌面服务与自动故障切换",
+   "内置 token 用量看板"
+  ],
+  "audience": "想低成本调用 LLM 的开发者",
+  "ai": true
  },
  "scarletdonorhovel/kiri-agent-extended": {
   "full_name": "scarletdonorhovel/kiri-agent-extended",
@@ -2132,7 +2772,15 @@
   "score": 54.37,
   "first_seen": "2026-12-08",
   "category": "AI 智能体",
-  "icon": "🤖"
+  "icon": "🤖",
+  "summary": "Rust 编写的开源终端 AI 智能体社区扩展版",
+  "highlights": [
+   "支持 GLM、DeepSeek、Kimi、Qwen 等多家模型",
+   "可插拔长期记忆后端与 MCP 客户端",
+   "提供 Windows 便携版与签名安装包"
+  ],
+  "audience": "终端 AI 编程用户",
+  "ai": true
  },
  "AvalancheTurkey/Claude-BugHunter-Lite": {
   "full_name": "AvalancheTurkey/Claude-BugHunter-Lite",
@@ -2161,7 +2809,15 @@
   "score": 54.11,
   "first_seen": "2026-12-08",
   "category": "渗透测试",
-  "icon": "🛡️"
+  "icon": "🛡️",
+  "summary": "精简版 Claude Code 漏洞挖掘技能包",
+  "highlights": [
+   "25 个高频技能覆盖侦察到报告",
+   "按主题渐进加载，节省上下文",
+   "离线漏洞模式包支持无网狩猎"
+  ],
+  "audience": "漏洞赏金与红队人员",
+  "ai": true
  },
  "Luban-Agents/Luban": {
   "full_name": "Luban-Agents/Luban",
@@ -2174,7 +2830,7 @@
    "llm",
    "robotics"
   ],
-  "stars": 47,
+  "stars": 48,
   "forks": 2,
   "created_at": "2026-12-07",
   "pushed_at": "2026-12-07",
@@ -2185,7 +2841,15 @@
   "score": 47.36,
   "first_seen": "2026-12-08",
   "category": "AI 智能体",
-  "icon": "🤖"
+  "icon": "🦾",
+  "summary": "可组合的具身智能体框架，支持闭环执行",
+  "highlights": [
+   "任务图连接规划、执行与验证",
+   "多尺度记忆保留空间与事实信息",
+   "适配厨房、桌面、双臂与导航任务"
+  ],
+  "audience": "具身智能与机器人研究者",
+  "ai": true
  },
  "keirioriawy1989/freelane": {
   "full_name": "keirioriawy1989/freelane",
@@ -2222,8 +2886,16 @@
   "stars_gained": 0,
   "score": 35.14,
   "first_seen": "2026-12-08",
-  "category": "AI 智能体",
-  "icon": "🤖"
+  "category": "开发工具",
+  "icon": "🔌",
+  "summary": "一个 OpenAI 兼容端点聚合 13 款免费模型",
+  "highlights": [
+   "PowerShell 一键安装即可对话",
+   "一条命令接入 OpenCode 全部模型",
+   "无需注册即可使用"
+  ],
+  "audience": "想低成本试模型的开发者",
+  "ai": true
  },
  "NandhaKishorM/sthiti": {
   "full_name": "NandhaKishorM/sthiti",
@@ -2250,7 +2922,15 @@
   "score": 30.07,
   "first_seen": "2026-12-08",
   "category": "大模型与推理",
-  "icon": "🧠"
+  "icon": "🧠",
+  "summary": "可持续学习新事实而不遗忘旧知识的语言模型",
+  "highlights": [
+   "逐条将事实写入模型权重",
+   "有监督或无答案均可学习",
+   "保存为普通检查点可直接加载"
+  ],
+  "audience": "持续学习与 AI 安全研究者",
+  "ai": true
  },
  "jwuthri-cloud/QuireAi": {
   "full_name": "jwuthri-cloud/QuireAi",
@@ -2280,7 +2960,15 @@
   "score": 20.32,
   "first_seen": "2026-12-08",
   "category": "AI 智能体",
-  "icon": "🤖"
+  "icon": "📓",
+  "summary": "AI 原生 Jupyter 笔记本 IDE，智能体可读写运行单元格",
+  "highlights": [
+   "Claude/Codex 读取实时内核状态并编辑运行",
+   "并行尝试多种方案，带步骤调试器",
+   "本地运行，纯 .ipynb 文件兼容"
+  ],
+  "audience": "数据科学与 AI 开发者",
+  "ai": true
  },
  "mosyahi/mydevice": {
   "full_name": "mosyahi/mydevice",
@@ -2308,8 +2996,16 @@
   "stars_gained": 0,
   "score": 20.16,
   "first_seen": "2026-12-08",
-  "category": "渗透测试",
-  "icon": "🛡️"
+  "category": "开发工具",
+  "icon": "🖥️",
+  "summary": "Rust+Tauri 打造的轻量 Windows 系统监控与清理套件",
+  "highlights": [
+   "实时硬件监控与安全清理缓存",
+   "本地安全审计，零遥测零广告",
+   "安装包仅 2.75MB，内存占用低"
+  ],
+  "audience": "Windows 系统维护用户",
+  "ai": true
  },
  "yanstd888/9routerx-vscode": {
   "full_name": "yanstd888/9routerx-vscode",
@@ -2334,8 +3030,16 @@
   "stars_gained": 0,
   "score": 18.43,
   "first_seen": "2026-12-08",
-  "category": "大模型与推理",
-  "icon": "🧠"
+  "category": "开发工具",
+  "icon": "🔀",
+  "summary": "9RouterX 网关的 VS Code 扩展，提供模型选择器",
+  "highlights": [
+   "原生模型选择器接入自托管网关",
+   "状态栏显示网关健康与模型数",
+   "一键打开网关仪表盘"
+  ],
+  "audience": "使用自托管 AI 网关的开发者",
+  "ai": true
  },
  "846652073ab-eng/agent-event-hooks": {
   "full_name": "846652073ab-eng/agent-event-hooks",
@@ -2369,8 +3073,16 @@
   "stars_gained": 0,
   "score": 17.07,
   "first_seen": "2026-12-08",
-  "category": "渗透测试",
-  "icon": "🛡️"
+  "category": "AI 智能体",
+  "icon": "🪝",
+  "summary": "AI 编码智能体的事件钩子与护栏中间件",
+  "highlights": [
+   "七生命周期事件洋葱中间件",
+   "YAML 规则拦截越界工具调用",
+   "拒答识别折叠，F1 达 0.933"
+  ],
+  "audience": "构建 AI 智能体的开发者",
+  "ai": true
  },
  "minpeter/pi-eni": {
   "full_name": "minpeter/pi-eni",
@@ -2398,7 +3110,15 @@
   "score": 16.1,
   "first_seen": "2026-12-08",
   "category": "大模型与推理",
-  "icon": "🧠"
+  "icon": "🪄",
+  "summary": "pi 与 omo 的模型感知提示词路由插件",
+  "highlights": [
+   "按活跃模型注入对应系统提示词",
+   "版本级变体与请求参数调优",
+   "内置可覆盖的提示词树"
+  ],
+  "audience": "LLM 提示词工程研究者",
+  "ai": true
  },
  "441777523/gemini-local-master-hub": {
   "full_name": "441777523/gemini-local-master-hub",
@@ -2437,8 +3157,16 @@
   "stars_gained": 0,
   "score": 13.7,
   "first_seen": "2026-12-08",
-  "category": "渗透测试",
-  "icon": "🛡️"
+  "category": "AI 智能体",
+  "icon": "🧠",
+  "summary": "把 Gemini 网页版变成能操作本机的全能开发代理 MCP 中枢",
+  "highlights": [
+   "48 个本地工具，覆盖代码、脚本、浏览器与桌面",
+   "Tailscale/Cloudflare 隧道 + OAuth 2.1 鉴权",
+   "多智能体派活与本地控制台"
+  ],
+  "audience": "本地 AI 编程代理用户",
+  "ai": true
  },
  "0xTaoZ/brain-recall": {
   "full_name": "0xTaoZ/brain-recall",
@@ -2478,7 +3206,15 @@
   "score": 11.0,
   "first_seen": "2026-12-08",
   "category": "AI 智能体",
-  "icon": "🤖"
+  "icon": "🧩",
+  "summary": "为多种编码智能体提供共享记忆的本地 RAG 框架",
+  "highlights": [
+   "毫秒级检索历史会话，约 2k token 返回",
+   "零 LLM 调用，纯本地索引",
+   "支持 Claude Code、Codex、Cursor 等"
+  ],
+  "audience": "多智能体开发者",
+  "ai": true
  },
  "zjmdong/studypal": {
   "full_name": "zjmdong/studypal",
@@ -2514,8 +3250,16 @@
   "stars_gained": 0,
   "score": 10.73,
   "first_seen": "2026-12-08",
-  "category": "AI 语音",
-  "icon": "🎙️"
+  "category": "AI 智能体",
+  "icon": "📚",
+  "summary": "指哪问哪、语音提问的纸面多模态 AI 学习伙伴",
+  "highlights": [
+   "摄像头识别纸面与指尖定位",
+   "离线唤醒词与语音交互",
+   "只给当前步骤的简短提示"
+  ],
+  "audience": "学生与家长",
+  "ai": true
  },
  "petrenk0n/stepzero": {
   "full_name": "petrenk0n/stepzero",
@@ -2530,7 +3274,7 @@
    "rlvr",
    "transformers"
   ],
-  "stars": 27,
+  "stars": 28,
   "forks": 4,
   "created_at": "2026-12-05",
   "pushed_at": "2026-12-07",
@@ -2541,7 +3285,15 @@
   "score": 10.04,
   "first_seen": "2026-12-08",
   "category": "大模型与推理",
-  "icon": "🧠"
+  "icon": "🧪",
+  "summary": "在自己 GPU 上训练小语言模型的教学代码库",
+  "highlights": [
+   "现代解码器 Transformer 完整实现",
+   "配套课程与实时训练看板",
+   "AdamW 与 Muon 优化器对比"
+  ],
+  "audience": "LLM 学习与研究者",
+  "ai": true
  },
  "dark-ps/Titan": {
   "full_name": "dark-ps/Titan",
@@ -2578,7 +3330,15 @@
   "score": 9.33,
   "first_seen": "2026-12-08",
   "category": "AI 智能体",
-  "icon": "🤖"
+  "icon": "🤖",
+  "summary": "能执行命令、改文件、浏览网页的浏览器端自主智能体",
+  "highlights": [
+   "聊天驱动的项目工作区",
+   "内置工具与多模型接入",
+   "从终端代理演进而来"
+  ],
+  "audience": "自动化开发者",
+  "ai": true
  },
  "Morrowmake/fitq": {
   "full_name": "Morrowmake/fitq",
@@ -2607,7 +3367,15 @@
   "score": 8.84,
   "first_seen": "2026-12-08",
   "category": "大模型与推理",
-  "icon": "🧠"
+  "icon": "⚙️",
+  "summary": "开放权重压缩格式与GPU量化工具链",
+  "highlights": [
+   "引擎无关的.fitq权重格式规范",
+   "含C99参考解码器与Python读取器",
+   "支持稠密与MoE模型CUDA量化"
+  ],
+  "audience": "模型量化与推理工程师",
+  "ai": true
  },
  "caTTo1in/EchoMind": {
   "full_name": "caTTo1in/EchoMind",
@@ -2642,8 +3410,16 @@
   "stars_gained": 0,
   "score": 8.11,
   "first_seen": "2026-12-08",
-  "category": "AI 智能体",
-  "icon": "🤖"
+  "category": "AI 语音",
+  "icon": "🎧",
+  "summary": "实时听写总结与面试辅助桌面应用",
+  "highlights": [
+   "本地离线SenseVoice免费转写",
+   "液态玻璃半透明悬浮小窗",
+   "课堂与面试双模式多Agent"
+  ],
+  "audience": "学生与求职备考者",
+  "ai": true
  },
  "RK905/baton": {
   "full_name": "RK905/baton",
@@ -2673,8 +3449,16 @@
   "stars_gained": 0,
   "score": 7.2,
   "first_seen": "2026-12-08",
-  "category": "渗透测试",
-  "icon": "🛡️"
+  "category": "AI 智能体",
+  "icon": "🏃",
+  "summary": "AI智能体间安全可验证知识交接",
+  "highlights": [
+   "生成签名脱敏的交接包",
+   "支持Claude Code、Cursor等",
+   "团队版含SSO、RBAC与审计"
+  ],
+  "audience": "多智能体协作团队",
+  "ai": true
  },
  "arnepeine/spot": {
   "full_name": "arnepeine/spot",
@@ -2714,7 +3498,15 @@
   "score": 7.02,
   "first_seen": "2026-12-08",
   "category": "大模型与推理",
-  "icon": "🧠"
+  "icon": "🔬",
+  "summary": "十分钟训练百毫秒推理的微型专家模型",
+  "highlights": [
+   "单一输出类型的微型专家",
+   "多语言欧洲行业基座模型",
+   "纯CPU本地运行无需GPU"
+  ],
+  "audience": "边缘AI与数据提取开发者",
+  "ai": true
  },
  "andrewtab4-commits/LSLM": {
   "full_name": "andrewtab4-commits/LSLM",
@@ -2742,7 +3534,15 @@
   "score": 6.71,
   "first_seen": "2026-12-08",
   "category": "大模型与推理",
-  "icon": "🧠"
+  "icon": "📚",
+  "summary": "用可换知识包查证事实的小语言模型",
+  "highlights": [
+   "知识存于磁盘知识包不靠记忆",
+   "每条事实均引用来源",
+   "跨macOS、Windows、Linux离线运行"
+  ],
+  "audience": "本地离线LLM爱好者",
+  "ai": true
  },
  "joshuavanderpoll/CVE-2026-124827": {
   "full_name": "joshuavanderpoll/CVE-2026-124827",
@@ -2775,7 +3575,15 @@
   "score": 6.46,
   "first_seen": "2026-12-08",
   "category": "漏洞与 PoC",
-  "icon": "🐞"
+  "icon": "🛡️",
+  "summary": "Django4Shell 任意文件写入致 RCE 的 PoC 与检测工具",
+  "highlights": [
+   "含 PoC 利用脚本与 Docker 靶场",
+   "提供 Nmap NSE 与 Nuclei 模板",
+   "详解 GeoDjango RasterField 漏洞链"
+  ],
+  "audience": "安全研究员与渗透测试者",
+  "ai": true
  },
  "metal-rl/MetalRL": {
   "full_name": "metal-rl/MetalRL",
@@ -2803,7 +3611,15 @@
   "score": 6.44,
   "first_seen": "2026-12-08",
   "category": "大模型与推理",
-  "icon": "🧠"
+  "icon": "🍎",
+  "summary": "基于 MLX 与 Metal 的苹果芯片 RLVR 训练框架",
+  "highlights": [
+   "统一内存零拷贝权重共享",
+   "自定义 Metal 内核实现随机舍入",
+   "支持单机 Mac 全参数后训练"
+  ],
+  "audience": "Mac 上做 RL 训练的开发者",
+  "ai": true
  },
  "tenhkspark/langguard": {
   "full_name": "tenhkspark/langguard",
@@ -2828,7 +3644,15 @@
   "score": 6.17,
   "first_seen": "2026-12-08",
   "category": "大模型与推理",
-  "icon": "🧠"
+  "icon": "🇯🇵",
+  "summary": "保持 LLM 输出为纯日文的小工具，零依赖",
+  "highlights": [
+   "入口注入 system 提示防语言漂移",
+   "出口检查简繁与外语混入",
+   "可作 CLI 或 CI 钩子使用"
+  ],
+  "audience": "写日文内容的 LLM 用户",
+  "ai": true
  },
  "firice/relay-translate": {
   "full_name": "firice/relay-translate",
@@ -2865,8 +3689,16 @@
   "stars_gained": 0,
   "score": 5.17,
   "first_seen": "2026-12-08",
-  "category": "大模型与推理",
-  "icon": "🧠"
+  "category": "开发工具",
+  "icon": "🌐",
+  "summary": "免 Key 的开源翻译聚合接口，兼容 OpenAI 与 DeepLX",
+  "highlights": [
+   "多引擎自动切换",
+   "沉浸式翻译等客户端开箱即用",
+   "Docker 一键部署"
+  ],
+  "audience": "需要免费翻译接口的用户",
+  "ai": true
  },
  "Janiecc/chat-memory-refinery": {
   "full_name": "Janiecc/chat-memory-refinery",
@@ -2900,6 +3732,14 @@
   "score": 4.98,
   "first_seen": "2026-12-08",
   "category": "AI 智能体",
-  "icon": "🤖"
+  "icon": "🧠",
+  "summary": "把聊天导出提炼为可审计长期记忆候选的工具",
+  "highlights": [
+   "隐私优先、默认离线运行",
+   "保留来源证据与审核状态",
+   "可插拔 Router 与 Extractor Agent"
+  ],
+  "audience": "做 AI 记忆系统的开发者",
+  "ai": true
  }
 }
