@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="GitHub 精选">
+<title>GitHub 每日精选</title>
+<style>
+  :root {
+    --bg1: #f4f1ff; --bg2: #eef6ff; --text: #2d2a3e; --sub: #7a7690;
+    --glass: rgba(255,255,255,.55); --border: rgba(255,255,255,.8);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg1: #15131f; --bg2: #101822; --text: #ece9f6; --sub: #9893ad;
+      --glass: rgba(255,255,255,.06); --border: rgba(255,255,255,.1); }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    margin: 0; min-height: 100vh; color: var(--text);
+    font-family: -apple-system, "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+    background: radial-gradient(circle at 15% 10%, #e5dcff 0, transparent 40%),
+                radial-gradient(circle at 90% 80%, #d8ecff 0, transparent 45%),
+                linear-gradient(160deg, var(--bg1), var(--bg2));
+    background-attachment: fixed;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { background: radial-gradient(circle at 15% 10%, #2a2150 0, transparent 40%),
+           radial-gradient(circle at 90% 80%, #14304a 0, transparent 45%),
+           linear-gradient(160deg, var(--bg1), var(--bg2)); background-attachment: fixed; }
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 60px; padding-top: max(20px, env(safe-area-inset-top)); }
+  header h1 { font-size: 26px; margin: 8px 0 4px; letter-spacing: .5px; }
+  header p { margin: 0; color: var(--sub); font-size: 13px; }
+  .glass {
+    background: var(--glass); border: 1px solid var(--border);
+    backdrop-filter: blur(20px) saturate(160%); -webkit-backdrop-filter: blur(20px) saturate(160%);
+    box-shadow: 0 6px 24px rgba(80,60,160,.08);
+  }
+  .toolbar { display: flex; gap: 8px; margin: 18px 0 14px; flex-wrap: wrap; }
+  .search { flex: 1 1 200px; border-radius: 14px; padding: 11px 14px; font-size: 15px; color: var(--text); outline: none; }
+  .seg { display: flex; border-radius: 14px; padding: 3px; }
+  .seg button { border: 0; background: none; color: var(--sub); font-size: 14px; padding: 8px 12px; border-radius: 11px; cursor: pointer; font-weight: 600; }
+  .seg button.on { background: rgba(124,92,255,.15); color: #6b4cff; }
+  .stats { display: flex; gap: 10px; margin-bottom: 16px; }
+  .stat { flex: 1; border-radius: 18px; padding: 12px 14px; }
+  .stat b { font-size: 22px; display: block; }
+  .stat span { font-size: 12px; color: var(--sub); }
+
+  .cat {
+    display: flex; align-items: center; gap: 12px; padding: 14px 16px; margin-bottom: 12px;
+    border-radius: 22px; cursor: pointer; position: relative; transition: transform .15s;
+  }
+  .cat:active { transform: scale(.98); }
+  .cat::before { content: ""; position: absolute; left: 10px; top: 16px; bottom: 16px; width: 4px; border-radius: 4px; background: var(--c); }
+  .cat .ic { width: 36px; height: 36px; margin-left: 8px; border-radius: 50%; display: grid; place-items: center; font-size: 18px; background: color-mix(in srgb, var(--c) 18%, transparent); }
+  .cat .name { font-weight: 700; font-size: 17px; flex: 1; }
+  .badge { font-size: 12px; font-weight: 700; padding: 2px 10px; border-radius: 10px; color: var(--c); background: color-mix(in srgb, var(--c) 16%, transparent); }
+  .cat .new { font-size: 11px; color: #fff; background: #ff5b7f; padding: 1px 7px; border-radius: 8px; margin-left: 6px; }
+  .chev { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; color: var(--c); background: color-mix(in srgb, var(--c) 14%, transparent); font-weight: 700; }
+
+  .back { border: 0; border-radius: 14px; padding: 9px 14px; font-size: 15px; color: #6b4cff; font-weight: 600; cursor: pointer; margin: 14px 0; }
+  .card { border-radius: 20px; padding: 16px; margin-bottom: 12px; }
+  .card .top { display: flex; align-items: center; gap: 10px; }
+  .card img { width: 32px; height: 32px; border-radius: 9px; }
+  .card a.title { font-weight: 700; font-size: 16px; color: var(--text); text-decoration: none; word-break: break-all; }
+  .card .summary { margin: 10px 0 6px; font-size: 15px; line-height: 1.55; }
+  .card .orig { font-size: 13px; color: var(--sub); line-height: 1.5; margin: 6px 0; }
+  .card ul { margin: 6px 0; padding-left: 18px; font-size: 14px; line-height: 1.6; }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tag { font-size: 12px; padding: 3px 9px; border-radius: 9px; background: rgba(124,92,255,.1); color: var(--sub); }
+  .tag.hot { background: rgba(255,91,127,.14); color: #e2456b; font-weight: 600; }
+  .empty { text-align: center; color: var(--sub); padding: 60px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>GitHub 每日精选</h1>
+    <p id="updated"></p>
+  </header>
+
+  <div class="toolbar">
+    <input id="q" class="search glass" placeholder="搜索项目、描述、语言…">
+    <div class="seg glass" id="range">
+      <button data-v="1">今日</button>
+      <button data-v="7" class="on">7 天</button>
+      <button data-v="30">30 天</button>
+      <button data-v="0">全部</button>
+    </div>
+  </div>
+
+  <div id="view"></div>
+</div>
+
+<script src="data.js"></script>
+<script>
+const D = window.PICKS || { repos: [], today: "", updated_at: "" };
+const COLORS = ["#e2456b", "#e8a317", "#d6457e", "#4a8fe0", "#7b5cff", "#2fae6e", "#8a6cf0", "#f08a24", "#3d9be9", "#9b59d0", "#14a3a3", "#c0569b"];
+const state = { range: 7, q: "", cat: null };
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+$("#updated").textContent = D.updated_at ? `更新于 ${D.updated_at} · 共收录 ${D.repos.length} 个项目` : "暂无数据，请先运行 python3 picks.py";
+
+function colorOf(name) { let h = 0; for (const ch of name) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return COLORS[h % COLORS.length]; }
+function daysAgo(d) { return Math.round((new Date(D.today) - new Date(d)) / 864e5); }
+
+function filtered() {
+  const q = state.q.trim().toLowerCase();
+  return D.repos.filter(r => {
+    if (state.range && daysAgo(r.first_seen) >= state.range) return false;
+    if (!q) return true;
+    return [r.full_name, r.description, r.summary, r.language, r.category, (r.topics || []).join(" ")].join(" ").toLowerCase().includes(q);
+  });
+}
+
+function renderList() {
+  const rs = filtered();
+  const groups = {};
+  rs.forEach(r => (groups[r.category] ||= []).push(r));
+  const cats = Object.entries(groups).sort((a, b) => b[1].length - a[1].length);
+  const todayN = rs.filter(r => r.first_seen === D.today).length;
+  let html = `<div class="stats">
+    <div class="stat glass"><b>${rs.length}</b><span>项目</span></div>
+    <div class="stat glass"><b>${cats.length}</b><span>分类</span></div>
+    <div class="stat glass"><b>${todayN}</b><span>今日新增</span></div></div>`;
+  if (!cats.length) html += `<div class="empty">这个范围内没有项目</div>`;
+  for (const [cat, list] of cats) {
+    const c = colorOf(cat), n = list.filter(r => r.first_seen === D.today).length;
+    html += `<div class="cat glass" style="--c:${c}" data-cat="${esc(cat)}">
+      <div class="ic">${esc(list[0].icon || "✨")}</div>
+      <div class="name">${esc(cat)}${n ? `<span class="new">+${n}</span>` : ""}</div>
+      <span class="badge">${list.length}</span><div class="chev">›</div></div>`;
+  }
+  $("#view").innerHTML = html;
+  document.querySelectorAll(".cat").forEach(el => el.onclick = () => { state.cat = el.dataset.cat; render(); scrollTo(0, 0); });
+}
+
+function card(r) {
+  const tags = [];
+  if (r.stars_gained) tags.push(`<span class="tag hot">🔥 今日 +${r.stars_gained}</span>`);
+  tags.push(`<span class="tag">⭐ ${r.stars.toLocaleString()}</span>`);
+  if (r.language) tags.push(`<span class="tag">${esc(r.language)}</span>`);
+  tags.push(`<span class="tag">${esc(r.source)}</span>`);
+  if (r.audience) tags.push(`<span class="tag">👤 ${esc(r.audience)}</span>`);
+  tags.push(`<span class="tag">收录 ${esc(r.first_seen)}</span>`);
+  return `<div class="card glass">
+    <div class="top">${r.owner_avatar ? `<img src="${esc(r.owner_avatar)}&s=64" loading="lazy" alt="">` : ""}
+      <a class="title" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.full_name)}</a></div>
+    ${r.summary ? `<div class="summary">${esc(r.summary)}</div>` : ""}
+    ${r.highlights?.length ? `<ul>${r.highlights.map(h => `<li>${esc(h)}</li>`).join("")}</ul>` : ""}
+    ${r.description ? `<div class="orig">${r.summary ? "原文：" : ""}${esc(r.description)}</div>` : ""}
+    <div class="meta">${tags.join("")}</div></div>`;
+}
+
+function renderCat() {
+  const list = filtered().filter(r => r.category === state.cat).sort((a, b) => (b.score || 0) - (a.score || 0));
+  $("#view").innerHTML = `<button class="back glass">‹ 全部分类</button>
+    <h2 style="margin:4px 0 14px">${esc(list[0]?.icon || "")} ${esc(state.cat)} <span style="color:var(--sub);font-size:15px">${list.length} 个</span></h2>
+    ${list.map(card).join("") || `<div class="empty">没有项目</div>`}`;
+  $(".back").onclick = () => { state.cat = null; render(); };
+}
+
+function render() { state.cat ? renderCat() : renderList(); }
+
+$("#q").oninput = e => { state.q = e.target.value; render(); };
+document.querySelectorAll("#range button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("#range button").forEach(x => x.classList.remove("on"));
+  b.classList.add("on"); state.range = +b.dataset.v; render();
+});
+render();
+</script>
+</body>
+</html>
