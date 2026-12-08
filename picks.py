@@ -3,8 +3,9 @@
 GitHub 每日精选：抓取热门/新晋仓库 → AI 中文分类与总结 → 生成网页和日报。
 
 只依赖 Python 标准库。
-- 有 GITHUB_TOKEN 环境变量时：API 限额更高，并使用 GitHub Models 做 AI 中文总结
-- 没有时：匿名抓取 + 关键词规则分类（之后有 token 时会自动补上 AI 总结）
+- GITHUB_TOKEN：可选，GitHub API 限额更高（Actions 里自动提供）
+- AI_API_KEY：可选，DeepSeek 等 OpenAI 兼容接口的 key，用于中文分类与总结
+- 没有 AI key 时：关键词规则分类（之后配上 key 会自动补上中文总结）
 """
 import datetime as dt
 import json
@@ -23,8 +24,10 @@ DOCS_DIR = ROOT / "docs"
 REPORTS_DIR = ROOT / "reports"
 
 TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
-MODEL = os.environ.get("AI_MODEL", "openai/gpt-4o-mini")
-AI_ENDPOINT = "https://models.github.ai/inference/chat/completions"
+# AI 使用 OpenAI 兼容接口，默认 DeepSeek；换其他厂商只需改这三个环境变量
+AI_KEY = os.environ.get("AI_API_KEY", "").strip()
+AI_ENDPOINT = os.environ.get("AI_BASE_URL", "").strip() or "https://api.deepseek.com/chat/completions"
+MODEL = os.environ.get("AI_MODEL", "").strip() or "deepseek-chat"
 MAX_NEW_PER_DAY = int(os.environ.get("MAX_NEW_PER_DAY", "40"))
 AI_BATCH = 5
 UA = "github-daily-picks/1.0"
@@ -202,23 +205,53 @@ def rule_classify(r):
     return DEFAULT_CAT
 
 
-def ai_chat(messages):
-    body = json.dumps({
-        "model": MODEL, "messages": messages, "temperature": 0.3,
-        "response_format": {"type": "json_object"},
-    }).encode()
-    req = urllib.request.Request(AI_ENDPOINT, data=body, method="POST", headers={
-        "Authorization": f"Bearer {TOKEN}",
+AI_ENDPOINTS = [(AI_ENDPOINT, MODEL)]
+
+
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *a, **k):  # 不要把 POST 重定向成 GET
+        return None
+
+
+_opener = urllib.request.build_opener(_NoRedirect)
+
+
+def _ai_call(url, model, messages, json_mode):
+    payload = {"model": model, "messages": messages, "temperature": 0.3}
+    if json_mode:
+        payload["response_format"] = {"type": "json_object"}
+    req = urllib.request.Request(url, data=json.dumps(payload).encode(), method="POST", headers={
+        "Authorization": f"Bearer {AI_KEY}",
         "Content-Type": "application/json",
         "Accept": "application/json",
         "User-Agent": UA,
     })
-    with urllib.request.urlopen(req, timeout=90) as r:
-        raw = r.read().decode("utf-8", errors="replace")
+    try:
+        with _opener.open(req, timeout=90) as r:
+            status, ctype, raw = r.status, r.headers.get("Content-Type", ""), r.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", "replace")[:300]
+        raise RuntimeError(f"HTTP {e.code} @ {url} [{model}]: {body}")
     try:
         return json.loads(raw)["choices"][0]["message"]["content"] or ""
     except Exception:
-        raise RuntimeError(f"AI 接口返回异常：{raw[:300]}")
+        raise RuntimeError(f"HTTP {status} @ {url} [{model}] {ctype}: {raw[:300]!r}")
+
+
+def ai_chat(messages):
+    errors = []
+    for i, (url, model) in enumerate(AI_ENDPOINTS):
+        for json_mode in (True, False):
+            try:
+                out = _ai_call(url, model, messages, json_mode)
+                if i:  # 备用接口可用，以后优先用它
+                    AI_ENDPOINTS.insert(0, AI_ENDPOINTS.pop(i))
+                return out
+            except Exception as e:
+                errors.append(str(e))
+                if "429" in str(e):
+                    raise
+    raise RuntimeError(" || ".join(errors))
 
 
 def parse_json_loose(txt):
@@ -273,20 +306,27 @@ def enrich(repos, db):
     for r in repos:
         if not r.get("category"):
             r["category"], r["icon"] = rule_classify(r)
-    if not TOKEN:
-        log("ℹ 未设置 GITHUB_TOKEN：使用关键词规则分类（无中文总结）")
+    with_ai = bool(AI_KEY)
+    if not with_ai:
+        log("ℹ 未设置 AI_API_KEY：使用关键词规则分类（无中文总结）")
         return
     todo = [r for r in repos if not r.get("ai")]
     log(f"▶ AI 中文总结：{len(todo)} 个仓库，模型 {MODEL}")
     cats = sorted({x.get("category") for x in db.values() if x.get("category")} | {c for c, _, _ in RULES})
+    fails = 0
     for i in range(0, len(todo), AI_BATCH):
         batch = todo[i:i + AI_BATCH]
         try:
             res = ai_classify(batch, cats)
+            fails = 0
         except Exception as e:
+            fails += 1
             log(f"  AI 批次失败，保留规则分类: {e}")
             if "429" in str(e):
-                log("  已达到 GitHub Models 每日限额，剩余的明天再补")
+                log("  AI 接口限流，剩余的下次再补")
+                break
+            if fails >= 3:
+                log("  连续失败 3 次，本次停止 AI 总结")
                 break
             continue
         for r in batch:
@@ -303,7 +343,7 @@ def enrich(repos, db):
             })
             cats.append(r["category"])
         log(f"  完成 {min(i + AI_BATCH, len(todo))}/{len(todo)}")
-        time.sleep(4)
+        time.sleep(1)
 
 
 # ---------------------------------------------------------------- 输出
@@ -337,7 +377,7 @@ def write_outputs(db, today_names):
 
 def main():
     db = json.loads(DATA_FILE.read_text("utf-8")) if DATA_FILE.exists() else {}
-    log(f"已有收录：{len(db)} 个；Token：{'有' if TOKEN else '无（匿名模式）'}")
+    log(f"已有收录：{len(db)} 个；GitHub Token：{'有' if TOKEN else '无'}；AI：{MODEL if AI_KEY else '未配置'}")
 
     cands = collect_candidates()
     for r in cands:
