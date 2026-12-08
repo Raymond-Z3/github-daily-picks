@@ -203,7 +203,10 @@ def rule_classify(r):
 
 
 def ai_chat(messages):
-    body = json.dumps({"model": MODEL, "messages": messages, "temperature": 0.3}).encode()
+    body = json.dumps({
+        "model": MODEL, "messages": messages, "temperature": 0.3,
+        "response_format": {"type": "json_object"},
+    }).encode()
     req = urllib.request.Request(AI_ENDPOINT, data=body, method="POST", headers={
         "Authorization": f"Bearer {TOKEN}",
         "Content-Type": "application/json",
@@ -211,7 +214,30 @@ def ai_chat(messages):
         "User-Agent": UA,
     })
     with urllib.request.urlopen(req, timeout=90) as r:
-        return json.loads(r.read())["choices"][0]["message"]["content"]
+        raw = r.read().decode("utf-8", errors="replace")
+    try:
+        return json.loads(raw)["choices"][0]["message"]["content"] or ""
+    except Exception:
+        raise RuntimeError(f"AI 接口返回异常：{raw[:300]}")
+
+
+def parse_json_loose(txt):
+    """从模型输出里尽量提取 JSON（兼容代码块、前后多余文字）。"""
+    txt = txt.strip()
+    txt = re.sub(r"^```[a-zA-Z]*\s*|\s*```$", "", txt)
+    try:
+        return json.loads(txt)
+    except Exception:
+        pass
+    pairs = sorted((("{", "}"), ("[", "]")), key=lambda p: txt.find(p[0]) if p[0] in txt else 1e9)
+    for open_c, close_c in pairs:
+        s, e = txt.find(open_c), txt.rfind(close_c)
+        if s != -1 and e > s:
+            try:
+                return json.loads(txt[s:e + 1])
+            except Exception:
+                continue
+    raise RuntimeError(f"无法解析 AI 输出：{txt[:300]!r}")
 
 
 def ai_classify(batch, existing_cats):
@@ -227,15 +253,19 @@ def ai_classify(batch, existing_cats):
     prompt = (
         "你是资深开源项目编辑。为下面每个 GitHub 仓库输出中文分类和介绍。\n"
         f"已有分类（优先复用，确实不合适再新建，新分类名 2~6 个汉字，可含英文缩写）：{', '.join(existing_cats)}\n"
-        "只返回 JSON 数组，不要任何其他文字，每项格式：\n"
+        '只返回一个 JSON 对象：{"items": [...]}，不要任何其他文字。items 每项格式：\n'
         '{"full_name": "...", "category": "分类名", "icon": "一个 emoji", '
         '"summary": "一句话说明它是什么（30字内）", '
         '"highlights": ["亮点1", "亮点2", "亮点3"], "audience": "适合谁（15字内）"}\n\n'
         + json.dumps(items, ensure_ascii=False)
     )
-    txt = ai_chat([{"role": "user", "content": prompt}])
-    txt = re.sub(r"^```(?:json)?|```$", "", txt.strip(), flags=re.M).strip()
-    return {x["full_name"]: x for x in json.loads(txt)}
+    data = parse_json_loose(ai_chat([
+        {"role": "system", "content": "你只输出合法 JSON。"},
+        {"role": "user", "content": prompt},
+    ]))
+    if isinstance(data, dict):
+        data = data.get("items") or next((v for v in data.values() if isinstance(v, list)), [])
+    return {x["full_name"]: x for x in data if isinstance(x, dict) and x.get("full_name")}
 
 
 def enrich(repos, db):
