@@ -1,0 +1,31 @@
+name: 每日更新
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # 每天 UTC 0:00 = 北京时间 8:00
+  workflow_dispatch:      # 允许在 Actions 页面手动点击运行
+
+permissions:
+  contents: write   # 提交更新后的数据
+  models: read      # 调用 GitHub Models 做 AI 中文总结（免费，无需额外 key）
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 抓取并生成
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TZ: Asia/Shanghai
+        run: python picks.py
+      - name: 提交结果
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A data docs reports
+          git diff --cached --quiet || git commit -m "每日精选 $(TZ=Asia/Shanghai date +%F)"
+          git push
