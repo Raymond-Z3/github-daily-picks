@@ -93,7 +93,10 @@
   <div id="view"></div>
 </div>
 
-<script src="data.js"></script>
+<script>
+  // 每次加载都带上时间戳，避免浏览器缓存旧数据
+  document.write('<script src="data.js?t=' + Date.now() + '"><\/script>');
+</script>
 <script>
 const D = window.PICKS || { repos: [], today: "", updated_at: "" };
 const COLORS = ["#e2456b", "#e8a317", "#d6457e", "#4a8fe0", "#7b5cff", "#2fae6e", "#8a6cf0", "#f08a24", "#3d9be9", "#9b59d0", "#14a3a3", "#c0569b"];
